@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-28T23:58:56.456859+00:00",
+  "checked_at": "2026-11-29T07:13:32.410948+00:00",
   "sources": [
     {
       "name": "Amazon Jobs",
@@ -178,7 +178,7 @@
       "endpoint": "https://raw.githubusercontent.com/DereC4/internships-and-newgrad/main/README.md",
       "policy_check": "robots.txt allows this public URL",
       "allowed": true,
-      "jobs": 2869
+      "jobs": 2850
     }
   ]
 }
