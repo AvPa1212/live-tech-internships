@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-02T04:58:05.563969+00:00",
+  "checked_at": "2026-12-03T04:52:37.954418+00:00",
   "sources": [
     {
       "name": "Amazon Jobs",
@@ -100,7 +100,7 @@
       "endpoint": "https://boards-api.greenhouse.io/v1/boards/stripe/jobs?content=true",
       "policy_check": "robots.txt allows this public URL",
       "allowed": true,
-      "jobs": 30
+      "jobs": 29
     },
     {
       "name": "Cloudflare Careers",
@@ -156,7 +156,7 @@
       "endpoint": "https://raw.githubusercontent.com/dreamworkhq/Tech-Internships-2027/main/data/listings.json",
       "policy_check": "robots.txt allows this public URL",
       "allowed": true,
-      "jobs": 1929
+      "jobs": 1965
     },
     {
       "name": "Zshah",
@@ -172,7 +172,7 @@
       "endpoint": "https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/main/.github/scripts/listings.json",
       "policy_check": "robots.txt allows this public URL",
       "allowed": true,
-      "jobs": 2479
+      "jobs": 2499
     },
     {
       "name": "DereC4",
@@ -180,7 +180,7 @@
       "endpoint": "https://raw.githubusercontent.com/DereC4/internships-and-newgrad/main/README.md",
       "policy_check": "robots.txt allows this public URL",
       "allowed": true,
-      "jobs": 3035
+      "jobs": 2918
     }
   ]
 }
