@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-03T04:52:37.954418+00:00",
+  "checked_at": "2026-12-04T05:52:30.772725+00:00",
   "sources": [
     {
       "name": "Amazon Jobs",
@@ -116,7 +116,7 @@
       "endpoint": "https://boards-api.greenhouse.io/v1/boards/datadog/jobs?content=true",
       "policy_check": "robots.txt allows this public URL",
       "allowed": true,
-      "jobs": 6
+      "jobs": 5
     },
     {
       "name": "Figma Careers",
@@ -132,7 +132,7 @@
       "endpoint": "https://boards-api.greenhouse.io/v1/boards/coinbase/jobs?content=true",
       "policy_check": "robots.txt allows this public URL",
       "allowed": true,
-      "jobs": 23
+      "jobs": 22
     },
     {
       "name": "Dropbox Careers",
@@ -156,7 +156,7 @@
       "endpoint": "https://raw.githubusercontent.com/dreamworkhq/Tech-Internships-2027/main/data/listings.json",
       "policy_check": "robots.txt allows this public URL",
       "allowed": true,
-      "jobs": 1965
+      "jobs": 1982
     },
     {
       "name": "Zshah",
@@ -164,7 +164,7 @@
       "endpoint": "https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/main/data/jobs.json",
       "policy_check": "robots.txt allows this public URL",
       "allowed": true,
-      "jobs": 1217
+      "jobs": 1258
     },
     {
       "name": "Vansh",
@@ -172,7 +172,7 @@
       "endpoint": "https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/main/.github/scripts/listings.json",
       "policy_check": "robots.txt allows this public URL",
       "allowed": true,
-      "jobs": 2499
+      "jobs": 2581
     },
     {
       "name": "DereC4",
@@ -180,7 +180,7 @@
       "endpoint": "https://raw.githubusercontent.com/DereC4/internships-and-newgrad/main/README.md",
       "policy_check": "robots.txt allows this public URL",
       "allowed": true,
-      "jobs": 2918
+      "jobs": 2864
     }
   ]
 }
