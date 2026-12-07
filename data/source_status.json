@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-06T20:23:38.044556+00:00",
+  "checked_at": "2026-12-07T02:03:30.505468+00:00",
   "sources": [
     {
       "name": "Amazon Jobs",
@@ -72,10 +72,9 @@
       "name": "Intel Jobs",
       "careers_url": "https://jobs.intel.com/",
       "endpoint": "https://jobs.intel.com/en/search-jobs/intern/599/1",
-      "policy_check": "fetch failed",
+      "policy_check": "robots.txt allows this public URL",
       "allowed": true,
-      "jobs": 0,
-      "error": "Unable to fetch https://jobs.intel.com/en/search-jobs/intern/599/1: HTTP Error 429: Too Many Requests"
+      "jobs": 0
     },
     {
       "name": "Salesforce Careers",
@@ -172,7 +171,7 @@
       "endpoint": "https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/main/.github/scripts/listings.json",
       "policy_check": "robots.txt allows this public URL",
       "allowed": true,
-      "jobs": 2612
+      "jobs": 2620
     },
     {
       "name": "DereC4",
@@ -180,7 +179,7 @@
       "endpoint": "https://raw.githubusercontent.com/DereC4/internships-and-newgrad/main/README.md",
       "policy_check": "robots.txt allows this public URL",
       "allowed": true,
-      "jobs": 2583
+      "jobs": 2573
     }
   ]
 }
