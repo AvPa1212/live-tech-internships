@@ -1,7 +1,7 @@
 # Live Tech Internships
 
-> **4,000 newest open roles** (of 6,644 collected), sorted by reported posting date.
-> Last updated: **2026-12-11 04:44 UTC**
+> **4,000 newest open roles** (of 6,653 collected), sorted by reported posting date.
+> Last updated: **2026-12-11 21:53 UTC**
 
 Jobs are deduplicated by canonical application URL. Roles with a reported application deadline are removed after it expires; listings are refreshed regularly from their sources. Roles without a source-provided posting date appear last. The table is capped at the newest 4,000 roles so GitHub can render the README; the complete normalized snapshot is in [`data/jobs.json`](data/jobs.json).
 
@@ -31,13 +31,19 @@ The updater uses only public career pages or public job-board endpoints. It chec
 | Reddit Careers | [careers](https://www.redditinc.com/careers) | [endpoint](https://boards-api.greenhouse.io/v1/boards/reddit/jobs?content=true) | allowed: robots.txt allows this public URL | 1 |
 | Dreamwork | [careers](https://github.com/dreamworkhq/Tech-Internships-2027) | [endpoint](https://raw.githubusercontent.com/dreamworkhq/Tech-Internships-2027/main/data/listings.json) | allowed: robots.txt allows this public URL | 1919 |
 | Zshah | [careers](https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships) | [endpoint](https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/main/data/jobs.json) | allowed: robots.txt allows this public URL | 1211 |
-| Vansh | [careers](https://github.com/vanshb03/Summer2027-Internships) | [endpoint](https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/main/.github/scripts/listings.json) | allowed: robots.txt allows this public URL | 2676 |
+| Vansh | [careers](https://github.com/vanshb03/Summer2027-Internships) | [endpoint](https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/main/.github/scripts/listings.json) | allowed: robots.txt allows this public URL | 2689 |
 | DereC4 | [careers](https://github.com/DereC4/internships-and-newgrad) | [endpoint](https://raw.githubusercontent.com/DereC4/internships-and-newgrad/main/README.md) | allowed: robots.txt allows this public URL | 2517 |
 
 ## Listings
 
 | Company | Role | Location | Posted | Source |
 | --- | --- | --- | --- | --- |
+| Datadog | [Applied Science Intern](https://careers.datadoghq.com/detail/8181440/?gh_jid=8181440) | Paris, France | 2026-12-11 (Posted today) | Datadog Careers |
+| Datadog | [Research Science Intern (PhD)](https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916) | New York, New York, USA | 2026-12-11 (Posted today) | Datadog Careers |
+| Datadog | [Research Science Intern (PhD)](https://careers.datadoghq.com/detail/8203657/?gh_jid=8203657) | New York, New York, USA; Pittsburgh, Pennsylvania, USA | 2026-12-11 (Posted today) | Datadog Careers |
+| Datadog | [Software Engineering Intern](https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186) | Paris, France | 2026-12-11 (Posted today) | Datadog Careers |
+| Datadog | [Software Engineering Intern](https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161) | Madrid, Spain | 2026-12-11 (Posted today) | Datadog Careers |
+| Dropbox | [Global Collections Analyst Intern](https://jobs.dropbox.com/listing/8471857?gh_jid=8471857) | Remote - Ireland | 2026-12-11 (Posted today) | Dropbox Careers |
 | Lucid Motors | [Intern, ADAS Product Benchmarking & Analytics, Summer 2027](https://www.dreamworkhq.com/job/d10112a6-be3d-484c-a243-27d3aeccb612?utm_source=github&utm_campaign=gh-tech-internships) | Newark, CA | 2026-12-11 (Posted today) | Dreamwork |
 | Trimble | [Software Testing Engineer Intern](https://www.dreamworkhq.com/job/100103ca-4452-424e-8adb-5211eff65372?utm_source=github&utm_campaign=gh-tech-internships) | US - CO, Westminster | 2026-12-11 (Posted today) | Dreamwork |
 | CrowdStrike | [IT Launch Intern (Summer 2027)](https://www.dreamworkhq.com/job/5081e4bc-d728-44be-b0bd-b57a9efcea90?utm_source=github&utm_campaign=gh-tech-internships) | USA - Sunnyvale, CA | 2026-12-11 (Posted today) | Dreamwork |
@@ -63,8 +69,21 @@ The updater uses only public career pages or public job-board endpoints. It chec
 | Hologic, Inc. | [Software Engineer Co-op](https://go.vansh.nyc/1XC) | Marlborough, MA | 2026-12-11 (Posted today) | Vansh |
 | Mackenzie Investments | [Data Engineering Intern, Pod Data Enablement](https://go.vansh.nyc/1XD) | Toronto, Canada | 2026-12-11 (Posted today) | Vansh |
 | ViaSat | [System Test Automation Engineer Intern](https://go.vansh.nyc/1XE) | Carlsbad, CA | 2026-12-11 (Posted today) | Vansh |
+| ViaSat | [System Test Automation Engineer Intern](https://go.vansh.nyc/1XJ) | Germantown, MD | 2026-12-11 (Posted today) | Vansh |
+| BNSF Railway | [Tech Intern](https://go.vansh.nyc/1XT) | Remote, United States, Fort Worth, TX | 2026-12-11 (Posted today) | Vansh |
 | Lucid Motors | [ADAS Product Benchmarking & Analytics Intern](https://go.vansh.nyc/1Xu) | Newark, CA | 2026-12-11 (Posted today) | Vansh |
 | Seagate Technology | [Software Engineering Intern, Edge Engineering Client Software](https://go.vansh.nyc/1Xy) | Fremont, CA | 2026-12-11 (Posted today) | Vansh |
+| Atlas Copco Group | [Business Intelligence Intern](https://go.vansh.nyc/1XZ) | Rock Hill, SC | 2026-12-11 (Posted today) | Vansh |
+| Dana | [Electrical Design and Embedded Software Engineer Intern](https://go.vansh.nyc/1Y2) | Boucherville, Canada | 2026-12-11 (Posted today) | Vansh |
+| Allianz | [AIM Investment Systems Analyst Intern](https://go.vansh.nyc/1Y6) | Minneapolis, MN | 2026-12-11 (Posted today) | Vansh |
+| Allianz | [Data Science Intern](https://go.vansh.nyc/1Y7) | Richmond, VA | 2026-12-11 (Posted today) | Vansh |
+| FormFactor | [Automation Software Engineer Intern](https://go.vansh.nyc/1Ye) | Livermore, CA | 2026-12-11 (Posted today) | Vansh |
+| Rocket Lab | [Flight Software Intern](https://go.vansh.nyc/1Yi) | Long Beach, CA | 2026-12-11 (Posted today) | Vansh |
+| The Clearing House | [Infrastructure Intern, Windows & Unix Security Vulnerability Management](https://go.vansh.nyc/1Yl) | Winston-Salem, NC | 2026-12-11 (Posted today) | Vansh |
+| Smartsheet Job Ads | [Software Engineering Intern, AI Experience Team](https://go.vansh.nyc/1Ym) | Bellevue, WA | 2026-12-11 (Posted today) | Vansh |
+| VT Industries | [Software QA Intern](https://go.vansh.nyc/1Yo) | Holstein, IA | 2026-12-11 (Posted today) | Vansh |
+| Passive Logic | [Embedded Systems Engineer Intern, Wireless Product](https://go.vansh.nyc/1Yc) | Holladay, UT | 2026-12-11 (Posted today) | Vansh |
+| North Carolina's Electric Cooperatives | [Cybersecurity Intern](https://go.vansh.nyc/1Yn) | Raleigh, NC | 2026-12-11 (Posted today) | Vansh |
 | Forward Networks | [AI Engineering Intern](https://go.vansh.nyc/1W0?utm_source=github-vansh-ouckah) | Santa Clara, CA | 2026-12-11 (Posted today) | DereC4 |
 | Zotec Partners | [Information Security Intern](https://go.vansh.nyc/1W2?utm_source=github-vansh-ouckah) | Carmel, IN | 2026-12-11 (Posted today) | DereC4 |
 | Iridium | [Data Engineering Intern 🇺🇸](https://go.vansh.nyc/1W4?utm_source=github-vansh-ouckah) | Chandler, AZ | 2026-12-11 (Posted today) | DereC4 |
@@ -77,6 +96,13 @@ The updater uses only public career pages or public job-board endpoints. It chec
 | Lockheed Martin | [Software Engineer Intern, Simulation](https://go.vansh.nyc/1XB) | Orlando, FL | 2026-12-11 (Posted today) | Vansh |
 | TikTok | [Machine Learning Engineer Intern, Global Monetization Product and Technology](https://go.vansh.nyc/1XH) | San Jose, CA | 2026-12-11 (Posted today) | Vansh |
 | Lockheed Martin | [Classified Cyber Security Intern](https://go.vansh.nyc/1Xx) | Orlando, FL | 2026-12-11 (Posted today) | Vansh |
+| Komatsu | [Robotics Intern](https://go.vansh.nyc/1Y4) | Warrendale, PA | 2026-12-11 (Posted today) | Vansh |
+| American Family Insurance Group | [Application Billing Center Developer Intern](https://go.vansh.nyc/1Y9) | Madison, WI | 2026-12-11 (Posted today) | Vansh |
+| Allianz | [Digital Platforms Intern](https://go.vansh.nyc/1Ya) | Richmond, VA | 2026-12-11 (Posted today) | Vansh |
+| Alayacare | [Fullstack Developer Intern](https://go.vansh.nyc/1Yd) | Montreal, Canada | 2026-12-11 (Posted today) | Vansh |
+| The Clearing House | [Technology DevOps Intern](https://go.vansh.nyc/1Yj) | New York, NY, Winston-Salem, NC | 2026-12-11 (Posted today) | Vansh |
+| The Clearing House | [Data & AI Intern](https://go.vansh.nyc/1Yk) | New York, NY | 2026-12-11 (Posted today) | Vansh |
+| Eulerity | [Web Development Engineer Intern](https://go.vansh.nyc/1Yp) | New York, NY | 2026-12-11 (Posted today) | Vansh |
 | ASML | [Internship - DevOps AI Engineer](https://zapply.jobs/l/d/workday-asml-asmlext1-J-00356311?s=gh-internships-2027) | Wilton, CT, USA | 2026-12-11 (Posted today) | DereC4 |
 | Analog Devices | [Manufacturing Test Engineering Intern](https://zapply.jobs/l/d/workday-analogdevices-external-R269924?s=gh-internships-2027) | US, MA, Chelmsford, Alpha | 2026-12-11 (Posted today) | DereC4 |
 | AstraZeneca | [Summer 2027 Research Assistant – Novel Hematological Cancer Drug Research](https://zapply.jobs/l/d/workday-astrazeneca-careers-R-266229?s=gh-internships-2027) | Cambridge Kendall SQ - MA | 2026-12-11 (Posted today) | DereC4 |
@@ -185,7 +211,6 @@ The updater uses only public career pages or public job-board endpoints. It chec
 | Medpace | [Software QA Test Engineer Intern - Spring 2027](https://uscareers-medpace.icims.com/jobs/12923/job) | Cincinnati, OH | 2026-12-11 (Posted today) | DereC4 |
 | Medpace | [Software Development Co-Op - Spring 2027](https://uscareers-medpace.icims.com/jobs/12922/job) | Cincinnati, OH | 2026-12-11 (Posted today) | DereC4 |
 | Stripe | [People Support Associate (Recruitment Coordination)](https://stripe.com/jobs/search?gh_jid=8447243) | Bengaluru | 2026-12-10 (Posted yesterday) | Stripe Careers |
-| Dropbox | [Global Collections Analyst Intern](https://jobs.dropbox.com/listing/8471857?gh_jid=8471857) | Remote - Ireland | 2026-12-10 (Posted yesterday) | Dropbox Careers |
 | Delta Faucet Company of Tennessee | [Industrial Design Co-Op](https://www.dreamworkhq.com/job/e0c16b4a-fdcd-4bde-a14e-fa1b9556e872?utm_source=github&utm_campaign=gh-tech-internships) | US - Indiana - Indianapolis | 2026-12-10 (Posted yesterday) | Dreamwork |
 | Apple | [RF Hardware Engineer Intern (Multi-Radio Coexistence) - Shanghai or Shenzhen](https://www.dreamworkhq.com/job/365173d9-8021-434b-b0eb-eed5239886da?utm_source=github&utm_campaign=gh-tech-internships) | Shanghai, 200335, United States | 2026-12-10 (Posted yesterday) | Dreamwork |
 | Kimley-Horn | [Landscape Architecture Intern](https://www.dreamworkhq.com/job/a032d8f7-8654-4e10-a690-fa0f7627ed98?utm_source=github&utm_campaign=gh-tech-internships) | San Jose, California, United States | 2026-12-10 (Posted yesterday) | Dreamwork |
@@ -253,12 +278,20 @@ The updater uses only public career pages or public job-board endpoints. It chec
 | Chemours | [Data Visualization Analyst Spring Intern](https://www.dreamworkhq.com/job/4f01d3c4-fac8-4f04-9574-50ebac098873?utm_source=github&utm_campaign=gh-tech-internships) | US - Remote | 2026-12-10 (Posted yesterday) | Dreamwork |
 | The Home Depot | [2027 Summer Internship - Software Engineering](https://www.dreamworkhq.com/job/c3fd062e-9fc7-4f8e-8b1e-56e940c084b0?utm_source=github&utm_campaign=gh-tech-internships) | STORE SUPPORT CENTER, ATLANTA - 9090 | 2026-12-10 (Posted yesterday) | Dreamwork |
 | Austin Sensing | [Software Test Engineer Intern](https://jobs.ashbyhq.com/austinsensing/d22b37f7-0d13-406b-a7aa-527f824d036d) | Austin, TX | 2026-12-10 (Posted yesterday) | DereC4 |
+| Winklevoss Capital | [Software Engineering Intern](https://jobs.ashbyhq.com/winklevosscapital/993a02c3-0169-40e9-90d9-89ab73a4ec28) | New York City | 2026-12-10 (Posted yesterday) | Zshah |
+| Celonis | [Summernaut Program - AI & Management Consulting (Value Engineering) Summer Intern](https://job-boards.greenhouse.io/celonis/jobs/8225282003?gh_jid=8225282003) | New York, US, New York | 2026-12-10 (Posted yesterday) | Zshah |
 | GRVTY | [AI Scientist Intern](https://job-boards.greenhouse.io/grvty/jobs/4538647009) | Cambridge, MA | 2026-12-10 (Posted yesterday) | DereC4 |
+| Legend Biotech | [Data Science, Omics Intern](https://job-boards.greenhouse.io/legendcareers/jobs/4762567005) | Somerset, New Jersey, United States | 2026-12-10 (Posted yesterday) | Zshah |
+| Legend Biotech | [Translational Data Science Intern](https://job-boards.greenhouse.io/legendcareers/jobs/4762580005) | Somerset, New Jersey, United States | 2026-12-10 (Posted yesterday) | Zshah |
+| Legend Biotech | [Process Data Analyst Intern](https://job-boards.greenhouse.io/legendcareers/jobs/4762662005) | Somerset, New Jersey, United States | 2026-12-10 (Posted yesterday) | Zshah |
 | Lucid Motors | [IT AI Engineering Intern](https://lucidmotors.com/careers/search/5290776007?gh_jid=5290776007&utm_source=Simplify&ref=Simplify) | Newark, CA | 2026-12-10 (Posted yesterday) | DereC4 |
 | Mercury | [Software Engineer Intern](https://job-boards.greenhouse.io/mercury/jobs/6284031004?utm_source=Simplify&ref=Simplify) | SF NYC | 2026-12-10 (Posted yesterday) | DereC4 |
 | National Life | [Data Science Intern - Summer 2027](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4489020009?utm_source=Simplify&ref=Simplify) | Montpelier, VT Addison, TX | 2026-12-10 (Posted yesterday) | DereC4 |
+| Planet | [Intern, Software Engineer - Enterprise AI](https://job-boards.greenhouse.io/planetlabs/jobs/8448489) | San Francisco, CA | 2026-12-10 (Posted yesterday) | Zshah |
+| Samsung Research America | [2027 Summer Intern, Software Engineer, Knox Security](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8976875002) | 665 Clyde Avenue, Mountain View, CA, USA | 2026-12-10 (Posted yesterday) | Zshah |
 | Smartsheet | [Software Engineering Intern - Vsactual](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460760?utm_source=Simplify&ref=Simplify) | Bellevue, WA | 2026-12-10 (Posted yesterday) | DereC4 |
 | Smartsheet | [Software Engineering Intern - Knowledge Graph Team](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8464329?utm_source=Simplify&ref=Simplify) | Bellevue, WA | 2026-12-10 (Posted yesterday) | DereC4 |
+| Smartsheet | [Software Engineering Internship, Resource Management Team](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8473930) | Bellevue, WA, USA | 2026-12-10 (Posted yesterday) | Zshah |
 | Waymo | [Intern](https://careers.withwaymo.com/jobs?gh_jid=8464008&utm_source=Simplify&ref=Simplify) | Mountain View, CA | 2026-12-10 (Posted yesterday) | DereC4 |
 | XPENG | [Research Scientist Intern — Foundation Models - World Models - and Closed-Loop RL](https://job-boards.greenhouse.io/xpengmotors/jobs/8975276002) | Santa Clara, CA | 2026-12-10 (Posted yesterday) | DereC4 |
 | Lockheed Martin | [AI Intern, IT Health Digital Solutions](https://go.vansh.nyc/1WM) | Fort Worth, TX, Orlando, FL, Owego, NY, Littleton, CO, Middlebury, CT, Arlington, VA | 2026-12-10 (Posted yesterday) | Vansh |
@@ -275,15 +308,14 @@ The updater uses only public career pages or public job-board endpoints. It chec
 | Bosch | [A.I. Integration Intern](https://go.vansh.nyc/1X8) | Albion, IN | 2026-12-10 (Posted yesterday) | Vansh |
 | Smartsheet Job Ads | [Software Engineering Intern, Resource Management Team](https://go.vansh.nyc/1X9) | Bellevue, WA | 2026-12-10 (Posted yesterday) | Vansh |
 | Excellus BCBS | [AI Engineering College Intern](https://go.vansh.nyc/1Xf) | Rochester, NY, Buffalo, NY, Utica, NY, DeWitt, NY, Binghamton, NY, Albany, NY | 2026-12-10 (Posted yesterday) | Vansh |
-| Southwest Power Pool | [Programmer/Developer Intern, IT Corporate Applications](https://go.vansh.nyc/1Xj) | Little Rock, AR | 2026-12-10 (Posted yesterday) | Vansh |
 | Mackenzie Investments | [Data Science Intern](https://go.vansh.nyc/1Xp) | Toronto, Canada | 2026-12-10 (Posted yesterday) | Vansh |
 | Mackenzie Investments | [Quantitative Developer Intern, Investment Management Fixed Income Platform Engineering](https://go.vansh.nyc/1Xq) | Canada | 2026-12-10 (Posted yesterday) | Vansh |
 | Hyundai Motor Company | [ADAS Perception & Machine Learning Engineering Intern](https://go.vansh.nyc/1Xr) | Superior Township, MI | 2026-12-10 (Posted yesterday) | Vansh |
 | General Dynamics Information Technology | [Artificial Intelligence/Machine Learning Intern, Defense Agencies](https://go.vansh.nyc/1Xs) | Falls Church, VA | 2026-12-10 (Posted yesterday) | Vansh |
-| Proofpoint | [AI Integration Intern](https://go.vansh.nyc/1Xt) | Toronto, Canada | 2026-12-10 (Posted yesterday) | Vansh |
 | Legend Biotech | [Master Data Management & Governance Intern](https://go.vansh.nyc/1Xn) | Raritan, NJ | 2026-12-10 (Posted yesterday) | Vansh |
 | Tactile Medical | [Integration Engineer Intern](https://go.vansh.nyc/1Xo) | Minneapolis, MN | 2026-12-10 (Posted yesterday) | Vansh |
 | Synopsys | [Hardware-Assisted Verification & Agentic AI Intern](https://go.vansh.nyc/1Xw) | Sunnyvale, CA | 2026-12-10 (Posted yesterday) | Vansh |
+| VITALL | [Software QA Intern](https://go.vansh.nyc/1Y0) | Remote, Canada, Toronto, Canada | 2026-12-10 (Posted yesterday) | Vansh |
 | Trace3 | [Software Engineer Intern](https://go.vansh.nyc/1Up?utm_source=github-vansh-ouckah) | Colorado Springs, CO | 2026-12-10 (Posted yesterday) | DereC4 |
 | Marmon Holdings | [AI Development Intern, Data Services](https://go.vansh.nyc/1V0?utm_source=github-vansh-ouckah) | Chicago, IL | 2026-12-10 (Posted yesterday) | DereC4 |
 | Smartsheet Job Ads | [Software Engineering Intern, Knowledge Graph](https://go.vansh.nyc/1V5?utm_source=github-vansh-ouckah) | Bellevue, WA | 2026-12-10 (Posted yesterday) | DereC4 |
@@ -303,6 +335,8 @@ The updater uses only public career pages or public job-board endpoints. It chec
 | Legend Biotech | [Data Science Intern, Omics](https://go.vansh.nyc/1Xi) | United States | 2026-12-10 (Posted yesterday) | Vansh |
 | Asana | [Software Engineer Intern](https://go.vansh.nyc/1Xk) | Vancouver, Canada | 2026-12-10 (Posted yesterday) | Vansh |
 | Mouser | [Software Engineer Intern](https://go.vansh.nyc/1Xm) | Mansfield, TX | 2026-12-10 (Posted yesterday) | Vansh |
+| The Clearing House | [Identity and Access Management Intern](https://go.vansh.nyc/1Y8) | New York, NY | 2026-12-10 (Posted yesterday) | Vansh |
+| Universal Health Services | [Information Security Analyst Intern](https://go.vansh.nyc/1Yf) | Tredyffrin, PA | 2026-12-10 (Posted yesterday) | Vansh |
 | ASML | [Internship - Mechanical Engineer](https://zapply.jobs/l/d/workday-asml-asmlext1-J-00359645?s=gh-internships-2027) | San Diego, CA, USA | 2026-12-10 (Posted yesterday) | DereC4 |
 | Aerospace Corporation | [2027 Computer Science/Data Engineering Grad Intern](https://zapply.jobs/l/d/workday-aero-external-R017436?s=gh-internships-2027) | El Segundo, CA | 2026-12-10 (Posted yesterday) | DereC4 |
 | Amazon.com Services LLC | [Applied Scientist Intern, Prime Air Flight Sciences — Vehicle Design, Modeling, & Test, Vehicle...](https://zapply.jobs/l/d/amazon-f3c67447-d6b9-456e-adf6-e08b7fd66e22?s=gh-internships-2027) | Seattle, WA | 2026-12-10 (Posted yesterday) | DereC4 |
@@ -558,6 +592,7 @@ The updater uses only public career pages or public job-board endpoints. It chec
 | Goaly | [Applied AI Engineer Intern — Summer 2027](https://jobs.ashbyhq.com/goaly/6839db90-003c-4d0c-811a-f1bfebca53db) | Palo Alto, CA, USA | 2026-12-09 (Posted 2 days ago) | Zshah |
 | HeartFlow | [Software Development Intern - Reporting and Visualization 🎓](https://job-boards.greenhouse.io/heartflowinc/jobs/6282222004?utm_source=Simplify&ref=Simplify) | SF | 2026-12-09 (Posted 2 days ago) | DereC4 |
 | Pinterest | [Software Engineer Intern](https://www.pinterestcareers.com/jobs/?gh_jid=8443043&utm_source=Simplify&ref=Simplify) | Remote in USA | 2026-12-09 (Posted 2 days ago) | DereC4 |
+| Redapt | [Artificial Intelligence (AI) Intern](https://job-boards.greenhouse.io/redapt/jobs/5507059008) | Las Vegas, Nevada, United States | 2026-12-09 (Posted 2 days ago) | Zshah |
 | Smartsheet | [Software Engineering Intern - Table Team](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8443526?utm_source=Simplify&ref=Simplify) | Bellevue, WA | 2026-12-09 (Posted 2 days ago) | DereC4 |
 | Smartsheet | [Software Engineering Internship - Agent Engineering](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8469895) | Bellevue, WA, USA | 2026-12-09 (Posted 2 days ago) | Zshah |
 | Smartsheet | [Software Engineering Intern - Subscriptions Team](https://job-boards.greenhouse.io/smartsheetur/jobs/8457811?utm_source=Simplify&ref=Simplify) | Bellevue, WA | 2026-12-09 (Posted 2 days ago) | DereC4 |
@@ -569,7 +604,6 @@ The updater uses only public career pages or public job-board endpoints. It chec
 | Emerson Electric | [Cloud Software Engineer Intern](https://go.vansh.nyc/1VG) | Austin, TX | 2026-12-09 (Posted 2 days ago) | Vansh |
 | Tools for Humanity | [Software Engineering Fellow](https://go.vansh.nyc/1VJ) | San Francisco, CA | 2026-12-09 (Posted 2 days ago) | Vansh |
 | Schneider Electric | [Firmware/Software Engineer Intern](https://go.vansh.nyc/1VR) | Cedar Rapids, IA | 2026-12-09 (Posted 2 days ago) | Vansh |
-| Keysight Technologies | [Process AI Automation Intern](https://go.vansh.nyc/1VW) | Austin, TX | 2026-12-09 (Posted 2 days ago) | Vansh |
 | Persona AI | [Reinforcement Learning Engineer Intern](https://go.vansh.nyc/1VX) | Houston, TX, Pensacola, FL | 2026-12-09 (Posted 2 days ago) | Vansh |
 | QTS | [Software Product Development Intern](https://go.vansh.nyc/1VY) | Ashburn, VA | 2026-12-09 (Posted 2 days ago) | Vansh |
 | iCapital Network | [Post-Investments Technology Intern](https://go.vansh.nyc/1VQ) | New York, NY | 2026-12-09 (Posted 2 days ago) | Vansh |
@@ -584,8 +618,9 @@ The updater uses only public career pages or public job-board endpoints. It chec
 | Halyard | [AI Operator Co-op](https://go.vansh.nyc/1Wt) | Toronto, Canada | 2026-12-09 (Posted 2 days ago) | Vansh |
 | Hypercubic | [Founding Software Engineer Intern, Backend](https://go.vansh.nyc/1Wd) | San Francisco, CA | 2026-12-09 (Posted 2 days ago) | Vansh |
 | Goaly | [Applied AI Engineer Intern](https://go.vansh.nyc/1We) | Palo Alto, CA | 2026-12-09 (Posted 2 days ago) | Vansh |
-| Skyworks | [Validation Automation Intern](https://go.vansh.nyc/1Xv) | Hillsboro, OR | 2026-12-09 (Posted 2 days ago) | Vansh |
 | Post Holdings | [SAP Programming/ABAP Intern](https://go.vansh.nyc/1Xl) | Hopkins, MN | 2026-12-09 (Posted 2 days ago) | Vansh |
+| Skyworks | [Validation Automation Intern](https://go.vansh.nyc/1Xv) | Hillsboro, OR | 2026-12-09 (Posted 2 days ago) | Vansh |
+| Teradyne | [Software Engineering Intern](https://go.vansh.nyc/1Y5) | North Reading, MA | 2026-12-09 (Posted 2 days ago) | Vansh |
 | KPMG | [Cyber Security Intern, Risk Services](https://go.vansh.nyc/1TV?utm_source=github-vansh-ouckah) | Montreal, Canada | 2026-12-09 (Posted 2 days ago) | DereC4 |
 | KPMG | [Cybersecurity Incident Response Intern](https://go.vansh.nyc/1TZ?utm_source=github-vansh-ouckah) | Montreal, Canada, Quebec City, Canada | 2026-12-09 (Posted 2 days ago) | DereC4 |
 | KLA | [AI and Machine Learning Engineering Intern, Multiple Teams](https://go.vansh.nyc/1U0?utm_source=github-vansh-ouckah) | Milpitas, CA | 2026-12-09 (Posted 2 days ago) | DereC4 |
@@ -889,7 +924,6 @@ The updater uses only public career pages or public job-board endpoints. It chec
 | LinkedIn | [Information Security Engineering Intern (Detection & Response), Summer 2027](https://jobs.smartrecruiters.com/LinkedIn3/744000166069249) | Sunnyvale, CA, United States (Hybrid) | 2026-12-08 (Posted 3 days ago) | Zshah |
 | Geoprobe Systems | [Software Development Intern](https://apply.workable.com/geoprobe/j/C17B5D6E69/) | Salina, Kansas, United States | 2026-12-08 (Posted 3 days ago) | Zshah |
 | ConocoPhillips | [Information Technology Intern](https://go.vansh.nyc/1UQ) | Bartlesville, OK, Houston, TX, Anchorage, AK | 2026-12-08 (Posted 3 days ago) | Vansh |
-| Haskell | [System Analytics Intern](https://go.vansh.nyc/1UR) | Atlanta, GA | 2026-12-08 (Posted 3 days ago) | Vansh |
 | Axcelis Technologies | [Data Scientist Co-op](https://go.vansh.nyc/1UT) | Beverly, MA | 2026-12-08 (Posted 3 days ago) | Vansh |
 | Noblis | [Computer Hardware Integration Intern](https://go.vansh.nyc/1UU) | Virginia Beach, VA, San Diego, CA | 2026-12-08 (Posted 3 days ago) | Vansh |
 | Medpace | [Software Development Co-op](https://go.vansh.nyc/1UV) | Cincinnati, OH | 2026-12-08 (Posted 3 days ago) | Vansh |
@@ -904,7 +938,10 @@ The updater uses only public career pages or public job-board endpoints. It chec
 | AbbVie | [Global Patient Safety Advanced Capabilities & AI Acceleration Intern](https://go.vansh.nyc/1Vc) | North Chicago, IL | 2026-12-08 (Posted 3 days ago) | Vansh |
 | Keysight Technologies | [AI and Business Analytics Intern](https://go.vansh.nyc/1Ve) | Santa Rosa, CA | 2026-12-08 (Posted 3 days ago) | Vansh |
 | Amazon | [Software Engineer Intern](https://go.vansh.nyc/1Vm) | San Francisco, CA | 2026-12-08 (Posted 3 days ago) | Vansh |
+| L3Harris Technologies | [Software/Cloud Engineer Intern](https://go.vansh.nyc/1Vw) | Melbourne, FL | 2026-12-08 (Posted 3 days ago) | Vansh |
 | Boston Scientific | [Software Engineer Intern](https://go.vansh.nyc/1Vk) | Arden Hills, MN | 2026-12-08 (Posted 3 days ago) | Vansh |
+| ATSG | [Data Intern](https://go.vansh.nyc/1Yg) | United States | 2026-12-08 (Posted 3 days ago) | Vansh |
+| ATSG | [Digital Banking Intern](https://go.vansh.nyc/1Yh) | Charlotte, NC | 2026-12-08 (Posted 3 days ago) | Vansh |
 | Squarepoint Capital | [Software Developer Intern](https://go.vansh.nyc/1Tw?utm_source=github-vansh-ouckah) | Montreal, Canada | 2026-12-08 (Posted 3 days ago) | DereC4 |
 | Capital Blue Cross | [AI-Assisted Development Intern](https://go.vansh.nyc/1Tx?utm_source=github-vansh-ouckah) | Harrisburg, PA | 2026-12-08 (Posted 3 days ago) | DereC4 |
 | Williams International | [Full Stack Developer Intern](https://go.vansh.nyc/1Vs) | Pontiac, MI | 2026-12-08 (Posted 3 days ago) | Vansh |
@@ -966,6 +1003,7 @@ The updater uses only public career pages or public job-board endpoints. It chec
 | CME Group | [Data & Analytics Intern](https://go.vansh.nyc/1TO) | Chicago, IL | 2026-12-07 (Posted 4 days ago) | Vansh |
 | NCR Voyix | [Software Engineer Intern](https://go.vansh.nyc/1TP) | Atlanta, GA | 2026-12-07 (Posted 4 days ago) | Vansh |
 | Constellation Energy | [AI Analyst Co-op](https://go.vansh.nyc/1TS) | Baltimore, MD | 2026-12-07 (Posted 4 days ago) | Vansh |
+| MerQube | [Financial Engineering Intern](https://go.vansh.nyc/1Ur) | New York, NY | 2026-12-07 (Posted 4 days ago) | Vansh |
 | RAVE Aerospace | [Software Engineering Intern](https://go.vansh.nyc/1Uw) | Brea, CA | 2026-12-07 (Posted 4 days ago) | Vansh |
 | Austin Sensing Company | [Software Test Engineer Intern](https://go.vansh.nyc/1Ug) | Austin, TX | 2026-12-07 (Posted 4 days ago) | Vansh |
 | Lanteris Space | [Quality Engineering Intern, AI Integration & Data Analytics](https://go.vansh.nyc/1Um) | San Jose, CA, Palo Alto, CA | 2026-12-07 (Posted 4 days ago) | Vansh |
@@ -1201,15 +1239,12 @@ The updater uses only public career pages or public job-board endpoints. It chec
 | Minitab | [DevOps Software Engineering Intern](https://job-boards.greenhouse.io/minitab/jobs/8222281003) | State College, PA | 2026-12-05 (Posted 6 days ago) | DereC4 |
 | Samsung Research America | [AI Wireless Research Intern 🎓](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8969975002?utm_source=Simplify&ref=Simplify) | Berkeley Heights, NJ | 2026-12-05 (Posted 6 days ago) | DereC4 |
 | Samsung Semiconductor | [Intern - AI Storage Systems Engineering](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8221383003) | San Jose, CA | 2026-12-05 (Posted 6 days ago) | DereC4 |
-| Diamond Foundry | [Front End Engineering Team Intern](https://jobs.lever.co/diamondfoundry/dbc873fa-215c-4eaf-b571-49eb34f47a85) | California, USA | 2026-12-05 (Posted 6 days ago) | DereC4 |
 | Oracle | [Software Engineer New Grad Intern - Undergrad - Full-Time](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352642?utm_source=Simplify&ref=Simplify) | Nashville, TN | 2026-12-05 (Posted 6 days ago) | DereC4 |
 | Lazard | [Data Governance Intern](https://go.vansh.nyc/1T8) | New York, NY | 2026-12-05 (Posted 6 days ago) | Vansh |
-| University Corporation for Atmospheric Research | [NSF Unidata Student Intern](https://go.vansh.nyc/1T9) | Boulder, CO | 2026-12-05 (Posted 6 days ago) | Vansh |
 | General Dynamics Information Technology | [Security Technical Intern](https://go.vansh.nyc/1Ta) | Windsor Mill, MD | 2026-12-05 (Posted 6 days ago) | Vansh |
 | The Home Depot | [AI Machine Learning Developer Intern](https://go.vansh.nyc/1Td) | Canada | 2026-12-05 (Posted 6 days ago) | Vansh |
 | Lindsay | [Cybersecurity Intern](https://go.vansh.nyc/1TE) | Omaha, NE | 2026-12-05 (Posted 6 days ago) | Vansh |
 | KLA | [Software Engineer Intern](https://go.vansh.nyc/1TH) | Milpitas, CA | 2026-12-05 (Posted 6 days ago) | Vansh |
-| Black Diamond Group | [Data Analyst Intern](https://go.vansh.nyc/1TI) | Calgary, Canada | 2026-12-05 (Posted 6 days ago) | Vansh |
 | US Foods | [Application Developer Intern](https://go.vansh.nyc/1Tj) | Rosemont, IL, Remote, United States | 2026-12-05 (Posted 6 days ago) | Vansh |
 | Marathon Petroleum | [Digital/Information Technology Co-op](https://go.vansh.nyc/1Tl) | Findlay, OH, San Antonio, TX | 2026-12-05 (Posted 6 days ago) | Vansh |
 | Rivian and Volkswagen Group Technologies | [Software Engineer Intern, Connected Systems](https://go.vansh.nyc/1PM?utm_source=github-vansh-ouckah) | Palo Alto, CA, Irvine, CA | 2026-12-05 (Posted 6 days ago) | DereC4 |
@@ -1217,6 +1252,8 @@ The updater uses only public career pages or public job-board endpoints. It chec
 | Solidigm | [AI Software Engineer Intern](https://go.vansh.nyc/1Rr?utm_source=github-vansh-ouckah) | Longmont, CO | 2026-12-05 (Posted 6 days ago) | DereC4 |
 | Vertiv | [Software Engineering Intern](https://go.vansh.nyc/1RE?utm_source=github-vansh-ouckah) | Austin, TX | 2026-12-05 (Posted 6 days ago) | DereC4 |
 | Pacific Defense | [Software Engineering Intern](https://go.vansh.nyc/1S1?utm_source=github-vansh-ouckah) | Mukilteo, WA | 2026-12-05 (Posted 6 days ago) | DereC4 |
+| University Corporation for Atmospheric Research | [NSF Unidata Student Intern](https://go.vansh.nyc/1T9) | Boulder, CO | 2026-12-05 (Posted 6 days ago) | Vansh |
+| Black Diamond Group | [Data Analyst Intern](https://go.vansh.nyc/1TI) | Calgary, Canada | 2026-12-05 (Posted 6 days ago) | Vansh |
 | Federal Reserve System | [2027 Summer Internship Program - Events Business Analyst Intern](https://zapply.jobs/l/d/workday-rb-frs-R-0000034103?s=gh-internships-2027) | Atlanta, GA | 2026-12-05 (Posted 6 days ago) | DereC4 |
 | Graco | [Environment, Health and Safety (EHS) Data Analytics Intern](https://zapply.jobs/l/d/workday-graco-graco-careers-R0023530?s=gh-internships-2027) | Dayton, Minnesota, USA | 2026-12-05 (Posted 6 days ago) | DereC4 |
 | KLA | [Internship: Machine Learning / AI Intern: Physics-Informed Modeling of Wafer Shape and...](https://zapply.jobs/l/d/workday-kla-search-2642804?s=gh-internships-2027) | Ann Arbor, MI | 2026-12-05 (Posted 6 days ago) | DereC4 |
@@ -1256,6 +1293,7 @@ The updater uses only public career pages or public job-board endpoints. It chec
 | Cambridge Associates | [Data Science & AI Engineer Intern](https://cambridgeassociates.wd5.myworkdayjobs.com/Handshake/job/Boston/Data-Science---AI-Engineer-Internship-Program_JR0000493?utm_source=Simplify&ref=Simplify) | Boston, MA | 2026-12-05 (Posted 6 days ago) | DereC4 |
 | Cisco | [Mechanical Engineer II (Intern) - United States](https://zapply.jobs/l/d/workday-cisco-cisco-careers-2031436?s=gh-internships-2027) | San Jose, California, US | 2026-12-05 (Posted 6 days ago) | DereC4 |
 | Diamond Foundry | [Device Engineering Intern 🎓](https://jobs.lever.co/diamondfoundry/b1099358-52d2-42e6-b49b-b55f84a1cf8a/apply?utm_source=Simplify&ref=Simplify) | South SF Stanford, CA | 2026-12-05 (Posted 6 days ago) | DereC4 |
+| Diamond Foundry | [Front End Engineering Team Intern](https://jobs.lever.co/diamondfoundry/dbc873fa-215c-4eaf-b571-49eb34f47a85) | California, USA | 2026-12-05 (Posted 6 days ago) | DereC4 |
 | Draper | [Systems Engineer Intern](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Systems-Engineering-Intern--Summer-2027-_JR003202-1?utm_source=Simplify&ref=Simplify) | Cambridge, MA | 2026-12-05 (Posted 6 days ago) | DereC4 |
 | Elevance Health | [Behavioral Health Product Management Intern 🎓](https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Behavioral-Health-Product-Management-Intern--Summer-2027_JR211600-1?utm_source=Simplify&ref=Simplify) | Atlanta, GA | 2026-12-05 (Posted 6 days ago) | DereC4 |
 | Environmental Defense Fund | [Flood Resilience Intern](https://osv-edf.wd5.myworkdayjobs.com/en-US/Confidential/job/Remote---US-Home/Louisiana-Flood-Resilience-Intern_REQ-002801?utm_source=Simplify&ref=Simplify) | New Orleans, LA Remote in USA | 2026-12-05 (Posted 6 days ago) | DereC4 |
@@ -1317,7 +1355,6 @@ The updater uses only public career pages or public job-board endpoints. It chec
 | Cloudflare | [Software Engineer Intern (2027)](https://boards.greenhouse.io/cloudflare/jobs/8245197?gh_jid=8245197) | In-Office | 2026-12-04 (Posted 7 days ago) | Cloudflare Careers |
 | Cloudflare | [Software Engineer Intern (2027) - Austin, TX](https://boards.greenhouse.io/cloudflare/jobs/8199958?gh_jid=8199958) | In-Office | 2026-12-04 (Posted 7 days ago) | Cloudflare Careers |
 | Cloudflare | [Software Engineer Intern (2027) - London, UK](https://boards.greenhouse.io/cloudflare/jobs/8245211?gh_jid=8245211) | In-Office | 2026-12-04 (Posted 7 days ago) | Cloudflare Careers |
-| Datadog | [Applied Science Intern](https://careers.datadoghq.com/detail/8181440/?gh_jid=8181440) | Paris, France | 2026-12-04 (Posted 7 days ago) | Datadog Careers |
 | USAFacts | [Graduate Research & Data Analyst Intern](https://www.dreamworkhq.com/job/e73b9d17-2829-468e-87ae-228ee81d1ecc?utm_source=github&utm_campaign=gh-tech-internships) | Bellevue, WA | 2026-12-04 (Posted 7 days ago) | Dreamwork |
 | Peak Energy | [Mechanical Design Intern (Summer 2027)](https://www.dreamworkhq.com/job/0ce8627c-d99b-4113-b75b-087e303a81b2?utm_source=github&utm_campaign=gh-tech-internships) | Burlingame, California | 2026-12-04 (Posted 7 days ago) | Dreamwork |
 | Gentex | [UI/UX Design Summer Intern 2027](https://www.dreamworkhq.com/job/a02abf1a-6a8b-4adb-ad2e-9b73a4d608d4?utm_source=github&utm_campaign=gh-tech-internships) | Zeeland, MI | 2026-12-04 (Posted 7 days ago) | Dreamwork |
@@ -1584,7 +1621,6 @@ The updater uses only public career pages or public job-board endpoints. It chec
 | Coco Robotics | [ML Engineer Internship](https://jobs.ashbyhq.com/cocodelivery/16c75d81-08af-4d95-8dfe-15fc0516b57a) | Los Angeles, CA | 2026-12-03 (Posted 8 days ago) | DereC4 |
 | Podium Automation | [Software Engineer Intern (Summer 2027)](https://jobs.ashbyhq.com/podium-automation/6dc6b245-29ff-4ba5-97b9-c7c535426aa8) | New York City | 2026-12-03 (Posted 8 days ago) | Zshah |
 | Bandwidth | [Data Platform Engineer Intern](https://job-boards.greenhouse.io/bandwidth/jobs/8432223?utm_source=Simplify&ref=Simplify) | Raleigh, NC | 2026-12-03 (Posted 8 days ago) | DereC4 |
-| GoFundMe | [Decision Science Intern 🎓](https://job-boards.greenhouse.io/gofundme/jobs/8380488?utm_source=Simplify&ref=Simplify) | SF | 2026-12-03 (Posted 8 days ago) | DereC4 |
 | Moloco | [Software Engineer Intern](https://job-boards.greenhouse.io/moloco/jobs/8220100003?utm_source=Simplify&ref=Simplify) | Seattle, WA Menlo Park, CA | 2026-12-03 (Posted 8 days ago) | DereC4 |
 | Moloco | [Machine Learning Engineer Intern](https://job-boards.greenhouse.io/moloco/jobs/8220103003?utm_source=Simplify&ref=Simplify) | Seattle, WA Menlo Park, CA | 2026-12-03 (Posted 8 days ago) | DereC4 |
 | National Information Solutions Cooperative | [Intern - Technical Application Analyst - Financials Software - SQL](https://job-boards.greenhouse.io/nisc/jobs/8430969) | Mandan, ND | 2026-12-03 (Posted 8 days ago) | DereC4 |
@@ -1623,6 +1659,7 @@ The updater uses only public career pages or public job-board endpoints. It chec
 | Breeze Airways | [Data Science Intern](https://go.vansh.nyc/1Or?utm_source=github-vansh-ouckah) | Cottonwood Heights, UT | 2026-12-03 (Posted 8 days ago) | DereC4 |
 | Rivian and Volkswagen Group Technologies | [Data Engineering Intern, AI & Analytics](https://go.vansh.nyc/1PO) | Toronto, Canada | 2026-12-03 (Posted 8 days ago) | Vansh |
 | Zebra Technologies | [Machine Learning Engineer Intern, WLAN Engineer, Mobile Computing](https://go.vansh.nyc/1RQ) | Holtsville, NY | 2026-12-03 (Posted 8 days ago) | Vansh |
+| GoFundMe | [Decision Science Intern 🎓](https://job-boards.greenhouse.io/gofundme/jobs/8380488?utm_source=Simplify&ref=Simplify) | SF | 2026-12-03 (Posted 8 days ago) | DereC4 |
 | Netflix | [Machine Learning Engineer Intern 🎓](https://explore.jobs.netflix.net/careers/job/790319819644?utm_source=Simplify&ref=Simplify) | LA Los Gatos, CA NYC | 2026-12-03 (Posted 8 days ago) | DereC4 |
 | Netflix | [Machine Learning/Artificial Intelligence Scientist Intern 🎓](https://explore.jobs.netflix.net/careers/job/790319819645?utm_source=Simplify&ref=Simplify) | LA Los Gatos, CA NYC | 2026-12-03 (Posted 8 days ago) | DereC4 |
 | Simons Foundation | [Software Engineer Intern](https://simonsfoundation.wd1.myworkdayjobs.com/en-US/simonsfoundationcareers/job/162-Fifth-Avenue-New-York-NY/Software-Engineer-Intern_R0002210?utm_source=Simplify&ref=Simplify) | NYC | 2026-12-03 (Posted 8 days ago) | DereC4 |
@@ -1724,6 +1761,7 @@ The updater uses only public career pages or public job-board endpoints. It chec
 | Tencent | [Data Science Intern](https://www.dreamworkhq.com/job/18cf5a6d-0037-4874-b8e1-0884771ab2b8?utm_source=github&utm_campaign=gh-tech-internships) | US-California-Palo Alto | 2026-12-02 (Posted 9 days ago) | Dreamwork |
 | External Career Page | [AI Engineering, ERP Intern- Summer 2027](https://www.dreamworkhq.com/job/16a85e34-41f0-4932-a532-bbbc07334a22?utm_source=github&utm_campaign=gh-tech-internships) | USA, NC, Cary | 2026-12-02 (Posted 9 days ago) | Dreamwork |
 | External Career Page | [AI Engineering, Business Systems Intern- Summer 2027](https://www.dreamworkhq.com/job/3a051283-10df-49f0-99ed-8232f964a44d?utm_source=github&utm_campaign=gh-tech-internships) | USA, NC, Cary | 2026-12-02 (Posted 9 days ago) | Dreamwork |
+| Emerson Collective | [Summer Intern, XQ Institute: Education Programming](https://jobs.lever.co/emersoncollective/0f25cff3-9909-4ed2-a01a-f4b49dd4c56e) | Oakland, CA | 2026-12-02 (Posted 9 days ago) | Zshah |
 | Empire State Realty Trust | [Network & Infrastructure Intern](https://jobs.lever.co/esrtreit/fd0e14b8-26a3-4bd7-926c-a62f6c6c1340) | New York, New York, United States | 2026-12-02 (Posted 9 days ago) | Zshah |
 | Mayo Clinic | [Intern- Computational Pathology and AI](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/396828) | Rochester, MN, United States | 2026-12-02 (Posted 9 days ago) | Zshah |
 | Ralliant | [Software Engineer Intern](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11320?utm_source=Simplify&ref=Simplify) | Beaverton, OR | 2026-12-02 (Posted 9 days ago) | DereC4 |
@@ -1741,10 +1779,8 @@ The updater uses only public career pages or public job-board endpoints. It chec
 | Esri | [Software Development Intern](https://go.vansh.nyc/1OW) | Redlands, CA | 2026-12-02 (Posted 9 days ago) | Vansh |
 | Royal Electric Company | [Cybersecurity Intern](https://go.vansh.nyc/1OK) | Sacramento, CA | 2026-12-02 (Posted 9 days ago) | Vansh |
 | Hook Music | [AI Music Research Intern](https://go.vansh.nyc/1OQ) | Remote, United States | 2026-12-02 (Posted 9 days ago) | Vansh |
-| AQR Capital Management | [Arbitrage Micro-Intern](https://go.vansh.nyc/1OU) | Greenwich, CT | 2026-12-02 (Posted 9 days ago) | Vansh |
 | ISO New England | [Student Intern, Market Analysis Tool](https://go.vansh.nyc/1OX) | Holyoke, MA | 2026-12-02 (Posted 9 days ago) | Vansh |
 | Verition Group | [Technology Intern](https://go.vansh.nyc/1OY) | Chicago, CT | 2026-12-02 (Posted 9 days ago) | Vansh |
-| John Deere | [Part-Time Student Intern, Data Science and Analytics](https://go.vansh.nyc/1P0) | Urbandale, IA, Austin, TX | 2026-12-02 (Posted 9 days ago) | Vansh |
 | Publicis Groupe | [Software Engineering Intern](https://go.vansh.nyc/1P3) | Chicago, IL | 2026-12-02 (Posted 9 days ago) | Vansh |
 | GIRO | [Software Development and Artificial Intelligence Intern](https://go.vansh.nyc/1Pa) | Montreal, Canada | 2026-12-02 (Posted 9 days ago) | Vansh |
 | Eli Lilly and Company | [Customer Insights & Analytics Data Engineering Intern](https://go.vansh.nyc/1Pg) | Indianapolis, IN | 2026-12-02 (Posted 9 days ago) | Vansh |
@@ -1774,6 +1810,7 @@ The updater uses only public career pages or public job-board endpoints. It chec
 | KLA | [Engineering AI Analytics for Robotics Intern](https://go.vansh.nyc/1N3?utm_source=github-vansh-ouckah) | Milpitas, CA | 2026-12-02 (Posted 9 days ago) | DereC4 |
 | Bank of Montreal | [Data Science Analyst Co-op, Audit AI & Analytics](https://go.vansh.nyc/1N4?utm_source=github-vansh-ouckah) | Toronto, Canada | 2026-12-02 (Posted 9 days ago) | DereC4 |
 | PatientPoint | [Data Governance Engineer Intern](https://go.vansh.nyc/1N5?utm_source=github-vansh-ouckah) | Cincinnati, OH | 2026-12-02 (Posted 9 days ago) | DereC4 |
+| John Deere | [Part-Time Student Intern, Data Science and Analytics](https://go.vansh.nyc/1P0) | Urbandale, IA, Austin, TX | 2026-12-02 (Posted 9 days ago) | Vansh |
 | RTX | [Software Engineer Intern](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CA-EL-SEGUNDO-R01--2000-E-Imperial-Hwy--BLDG-R01/Software-Engineering-Intern--Summer-2027-_01890927?utm_source=Simplify&ref=Simplify) | El Segundo, CA | 2026-12-02 (Posted 9 days ago) | DereC4 |
 | Conning | [Investment Data Analyst Intern](https://conning.wd503.myworkdayjobs.com/conningcareers/job/Hartford-CT/Investment-Data-Analyst-Intern--Summer-2027-_JR1136?utm_source=Simplify&ref=Simplify) | Hartford, CT | 2026-12-02 (Posted 9 days ago) | DereC4 |
 | Netic | [Software Engineer Intern](https://jobs.ashbyhq.com/netic/4fdf0ad2-7cc7-465d-8045-80adf42e90f1/application?embed=true&utm_source=Simplify&ref=Simplify) | SF | 2026-12-02 (Posted 9 days ago) | DereC4 |
@@ -1891,7 +1928,7 @@ The updater uses only public career pages or public job-board endpoints. It chec
 | W.W. Grainger | [Applied Machine Learning Intern](https://go.vansh.nyc/1Oj) | Chicago, IL | 2026-12-01 (Posted 10 days ago) | Vansh |
 | Hunton Group | [Building Automation System Graphics Engineer Intern](https://go.vansh.nyc/1Pd) | Houston, TX | 2026-12-01 (Posted 10 days ago) | Vansh |
 | Trane Technologies | [BrainBox AI Intern](https://go.vansh.nyc/1Ru) | Montreal, Canada | 2026-12-01 (Posted 10 days ago) | Vansh |
-| Datadog | [Research Science Intern (PhD)](https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916) | New York, New York, USA | 2026-11-30 (Posted 11 days ago) | Datadog Careers |
+| Lockheed Martin | [Software Engineer Intern, OOP](https://go.vansh.nyc/1Yb) | Huntsville, AL | 2026-12-01 (Posted 10 days ago) | Vansh |
 | Tri | [Robotics Intern, Mobile Manipulation](https://www.dreamworkhq.com/job/cdf6ba68-5f1f-4ecd-8455-803dfdfa0ccd?utm_source=github&utm_campaign=gh-tech-internships) | Los Altos, CA | 2026-11-30 (Posted 11 days ago) | Dreamwork |
 | Zoox | [PhD Data Scientist Intern [Summer 2027]](https://www.dreamworkhq.com/job/e4d94f80-faa2-4a76-af8c-3cfe51822371?utm_source=github&utm_campaign=gh-tech-internships) | Foster City, CA | 2026-11-30 (Posted 11 days ago) | Dreamwork |
 | Standinsurance | [Software Engineer Intern, Applied Science (Summer 2027)](https://www.dreamworkhq.com/job/8756c352-580c-40f2-8ee1-39f4b41c6ce3?utm_source=github&utm_campaign=gh-tech-internships) | San Francisco | 2026-11-30 (Posted 11 days ago) | Dreamwork |
@@ -2164,7 +2201,6 @@ The updater uses only public career pages or public job-board endpoints. It chec
 | SambaNova | [ML Infrastructure Engineer Intern](https://go.vansh.nyc/1Jp) | Austin, TX, San Jose, CA | 2026-11-25 (Posted 16 days ago) | Vansh |
 | SambaNova | [Machine Learning Engineer Intern](https://go.vansh.nyc/1Jr) | Austin, TX, San Jose, CA | 2026-11-25 (Posted 16 days ago) | Vansh |
 | Draper | [Cyber Effects Engineering Intern](https://go.vansh.nyc/1Jv) | Cambridge, MA | 2026-11-25 (Posted 16 days ago) | Vansh |
-| Xona Space | [Software Engineering Intern, Engineering Productivity](https://go.vansh.nyc/1Jx) | Burlingame, CA | 2026-11-25 (Posted 16 days ago) | Vansh |
 | Danaher Corporation | [Software Engineering Intern](https://go.vansh.nyc/1Jy) | Chaska, MN | 2026-11-25 (Posted 16 days ago) | Vansh |
 | SambaNova | [AI Performance Engineer Intern](https://go.vansh.nyc/1Jj) | Austin, TX, San Jose, CA | 2026-11-25 (Posted 16 days ago) | Vansh |
 | SambaNova | [Compiler Engineer Intern](https://go.vansh.nyc/1Jk) | Austin, TX, San Jose, CA | 2026-11-25 (Posted 16 days ago) | Vansh |
@@ -2246,6 +2282,7 @@ The updater uses only public career pages or public job-board endpoints. It chec
 | Carollo Engineers | [Infrastructure Engineering Intern - Civil/Environmental](https://www.dreamworkhq.com/job/ffccc169-ab37-485e-a2a9-7d96a26d1eab?utm_source=github&utm_campaign=gh-tech-internships) | Seattle, WA, US | 2026-11-24 (Posted 17 days ago) | Dreamwork |
 | Instead | [Software Engineering Intern](https://www.dreamworkhq.com/job/1b5ff6b0-1cad-4cdd-afe4-519ee2445619?utm_source=github&utm_campaign=gh-tech-internships) | San Francisco | 2026-11-24 (Posted 17 days ago) | Dreamwork |
 | PatientPoint | [Data Engineer Intern](https://job-boards.greenhouse.io/patientpointinviteonly/jobs/4755910005) | Cincinnati, Ohio, United States | 2026-11-24 (Posted 17 days ago) | Zshah |
+| Emerson Collective | [Summer Intern, Technology: Cyber Operations](https://jobs.lever.co/emersoncollective/05b4d15a-6515-4600-8dbe-c20b4cce8d27) | Washington, D.C. | 2026-11-24 (Posted 17 days ago) | Zshah |
 | BEUMER Group | [AI Development Intern](https://jobs.smartrecruiters.com/BEUMERGroup1/744000163483739) | Somerset, New Jersey, United States | 2026-11-24 (Posted 17 days ago) | Zshah |
 | Veolia | [Manufacturing Software Engineer Intern](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000163377969) | Boulder, CO, United States | 2026-11-24 (Posted 17 days ago) | Zshah |
 | Illumio | [Engineering Intern, Architecture Platform](https://go.vansh.nyc/1HI) | Sunnyvale, CA | 2026-11-24 (Posted 17 days ago) | Vansh |
@@ -2299,7 +2336,6 @@ The updater uses only public career pages or public job-board endpoints. It chec
 | Jabil | [IT Programmer Analyst Intern](https://go.vansh.nyc/1Ho) | Florence, KY | 2026-11-23 (Posted 18 days ago) | Vansh |
 | Contoro Robotics | [Robotics Software Engineer Intern, Autonomy & Automation](https://go.vansh.nyc/1Hp) | Austin, TX | 2026-11-23 (Posted 18 days ago) | Vansh |
 | CornerStone Partners | [AI and Automation Intern](https://go.vansh.nyc/1Hq) | Charlottesville, VA | 2026-11-23 (Posted 18 days ago) | Vansh |
-| Illumio | [Engineering Intern, Security Platforms](https://go.vansh.nyc/1HB) | Sunnyvale, CA | 2026-11-23 (Posted 18 days ago) | Vansh |
 | MITRE | [Cyber Operations Engineer Intern](https://go.vansh.nyc/1HS) | McLean, VA | 2026-11-23 (Posted 18 days ago) | Vansh |
 | GrayMatter Robotics | [Robotics Engineering Intern, Systems & Applications](https://go.vansh.nyc/1QT) | Carson, CA | 2026-11-23 (Posted 18 days ago) | Vansh |
 | Southern Farm Bureau Life Insurance | [Cyber Security Co-op](https://go.vansh.nyc/1G0?utm_source=github-vansh-ouckah) | Jackson, MS | 2026-11-23 (Posted 18 days ago) | DereC4 |
@@ -2309,6 +2345,7 @@ The updater uses only public career pages or public job-board endpoints. It chec
 | NVIDIA | [Technical Marketing Engineering Intern, Digital Biology and Scientific Computing](https://go.vansh.nyc/1Gd?utm_source=github-vansh-ouckah) | Santa Clara, CA | 2026-11-23 (Posted 18 days ago) | DereC4 |
 | First Resonance | [Software Engineering Intern, Platform](https://go.vansh.nyc/1GE) | Los Angeles, CA | 2026-11-23 (Posted 18 days ago) | Vansh |
 | MDA | [Junior Security Administrator Intern](https://go.vansh.nyc/1GI) | Sainte-Anne-de-Bellevue, Canada | 2026-11-23 (Posted 18 days ago) | Vansh |
+| Illumio | [Engineering Intern, Security Platforms](https://go.vansh.nyc/1HB) | Sunnyvale, CA | 2026-11-23 (Posted 18 days ago) | Vansh |
 | MITRE | [TECH Futures Intern](https://go.vansh.nyc/1QU) | McLean, VA | 2026-11-23 (Posted 18 days ago) | Vansh |
 | EP Wealth Advisors | [Data AI Engineer Intern](https://jobs.lever.co/epwealth/b9b8ce36-70e5-495e-8ec2-f06456b5851b/apply?utm_source=Simplify&ref=Simplify) | Austin, TX Torrance, CA | 2026-11-23 (Posted 18 days ago) | DereC4 |
 | Acuity Insurance | [Software Engineer Intern](https://recruiting2.ultipro.com/her1001acfin/JobBoard/ab33798a-3521-417b-8db8-a8e435c475fa/OpportunityDetail?opportunityId=57946ef1-ca27-4ef4-b48d-829da2dfd217&utm_source=Simplify&ref=Simplify) | Remote in USA Sheboygan, WI | 2026-11-23 (Posted 18 days ago) | DereC4 |
@@ -2563,7 +2600,6 @@ The updater uses only public career pages or public job-board endpoints. It chec
 | Kudu Dynamics | [Software Developer Intern](https://go.vansh.nyc/1Eu) | Fort Belvoir, VA | 2026-11-20 (Posted 21 days ago) | Vansh |
 | Nelnet | [Data Analytics Intern](https://go.vansh.nyc/1Ev) | Lincoln, NE | 2026-11-20 (Posted 21 days ago) | Vansh |
 | White Cap Supply Holdings | [Information Security Intern, Corporate](https://go.vansh.nyc/1Ew) | United States | 2026-11-20 (Posted 21 days ago) | Vansh |
-| TransUnion | [Data Science & Analytics Intern](https://go.vansh.nyc/1Ea) | Chicago, IL | 2026-11-20 (Posted 21 days ago) | Vansh |
 | Illinois Tool Works | [Software Engineering Intern](https://go.vansh.nyc/1EF) | Appleton, WI | 2026-11-20 (Posted 21 days ago) | Vansh |
 | Rockwell Automation | [Firmware Engineering Intern](https://go.vansh.nyc/1Ey) | Milwaukee, WI | 2026-11-20 (Posted 21 days ago) | Vansh |
 | Gorbel | [Front-End Web Developer Co-op](https://go.vansh.nyc/1F2) | Victor, NY | 2026-11-20 (Posted 21 days ago) | Vansh |
@@ -2580,6 +2616,7 @@ The updater uses only public career pages or public job-board endpoints. It chec
 | State Street | [Software Engineering Intern](https://go.vansh.nyc/1C0?utm_source=github-vansh-ouckah) | Quincy, MA | 2026-11-20 (Posted 21 days ago) | DereC4 |
 | Microsoft | [Research Intern, Computer Vision and Deep Learning](https://go.vansh.nyc/1Cv?utm_source=github-vansh-ouckah) | Redmond, WA | 2026-11-20 (Posted 21 days ago) | DereC4 |
 | Qualcomm | [GPU Compiler Development Intern, HW](https://go.vansh.nyc/1Cy?utm_source=github-vansh-ouckah) | Markham, Canada | 2026-11-20 (Posted 21 days ago) | DereC4 |
+| TransUnion | [Data Science & Analytics Intern](https://go.vansh.nyc/1Ea) | Chicago, IL | 2026-11-20 (Posted 21 days ago) | Vansh |
 | Camping World | [BI & AI Analyst Intern](https://go.vansh.nyc/1M2?utm_source=github-vansh-ouckah) | Chicago, IL | 2026-11-20 (Posted 21 days ago) | DereC4 |
 | Ralliant | [System Level Verification Engineer Intern](https://go.vansh.nyc/1QM) | Remote, United States | 2026-11-20 (Posted 21 days ago) | Vansh |
 | Park National Bank | [Data Engineering/Data Science Intern](https://go.vansh.nyc/1QP) | Newark, OH, Columbus, OH | 2026-11-20 (Posted 21 days ago) | Vansh |
@@ -2658,6 +2695,7 @@ The updater uses only public career pages or public job-board endpoints. It chec
 | HeartFlow | [Platform Engineering Intern (Summer 2027)](https://job-boards.greenhouse.io/heartflowinc/jobs/6263395004) | San Francisco, California | 2026-11-19 (Posted 22 days ago) | Zshah |
 | Minitab | [Software Engineering Intern](https://job-boards.greenhouse.io/minitab/jobs/8200708003) | State College, PA | 2026-11-19 (Posted 22 days ago) | DereC4 |
 | Pacific Fusion | [Summer 2027 HPC/DevOps Engineering Intern](https://job-boards.greenhouse.io/pacificfusion/jobs/4505668009) | San Leandro, CA | 2026-11-19 (Posted 22 days ago) | DereC4 |
+| Emerson Collective | [Summer Intern, Technology: CRM AI Enablement](https://jobs.lever.co/emersoncollective/1e5ff080-8cf0-44e8-99cc-5beffd70daa9) | New York, NY | 2026-11-19 (Posted 22 days ago) | Zshah |
 | Texas Instruments | [Systems Engineering Intern (Robotics and AI) at Kilby Labs](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25016336) | Dallas, TX, United States | 2026-11-19 (Posted 22 days ago) | Zshah |
 | Texas Instruments | [Synthetic Data for Edge AI System Engineer Intern](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25016339) | Dallas, TX, United States | 2026-11-19 (Posted 22 days ago) | Zshah |
 | Stantec | [Civil Engineering Intern - Infrastructure (Summer 2027)](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008995) | Charleston, SC, United States | 2026-11-19 (Posted 22 days ago) | Zshah |
@@ -2917,15 +2955,10 @@ The updater uses only public career pages or public job-board endpoints. It chec
 | Bask | [Machine Learning Engineering Intern](https://apply.workable.com/bask-health-1/j/71AEBBCADE/) | USA | 2026-11-15 (Posted 26 days ago) | DereC4 |
 | Bask | [Frontend Engineering Intern](https://apply.workable.com/bask-health-1/j/9C2964C7CD/) | USA | 2026-11-15 (Posted 26 days ago) | DereC4 |
 | Viavi Solutions | [Software Engineering Co-op](https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Germantown-MD-USA/Software-Engineering-Co-op_260005308-1) | Germantown, MD USA | 2026-11-15 (Posted 26 days ago) | Zshah |
-| General Dynamics Information Technology | [JMSC-P Boundary Enclave Administrator Intern 🇺🇸](https://go.vansh.nyc/1y7?utm_source=github-vansh-ouckah) | Schofield, HI | 2026-11-15 (Posted 26 days ago) | DereC4 |
-| ASML | [Data Scientist Intern](https://go.vansh.nyc/1yl?utm_source=github-vansh-ouckah) | Wilton, CT | 2026-11-15 (Posted 26 days ago) | DereC4 |
-| TikTok | [Machine Learning Engineer Intern, Data-Global E-Commerce-Search](https://go.vansh.nyc/1ym?utm_source=github-vansh-ouckah) | San Jose, CA | 2026-11-15 (Posted 26 days ago) | DereC4 |
 | Origin Bank | [Cybersecurity Intern](https://go.vansh.nyc/1yr?utm_source=github-vansh-ouckah) | Ruston, LA | 2026-11-15 (Posted 26 days ago) | DereC4 |
 | Bask | [Machine Learning Engineering Intern](https://go.vansh.nyc/1ys?utm_source=github-vansh-ouckah) | United States | 2026-11-15 (Posted 26 days ago) | DereC4 |
 | Bask | [AI Engineering Intern](https://go.vansh.nyc/1yt?utm_source=github-vansh-ouckah) | United States | 2026-11-15 (Posted 26 days ago) | DereC4 |
 | Samsung Semiconductor | [Compiler Engineer Intern](https://go.vansh.nyc/1yw?utm_source=github-vansh-ouckah) | San Jose, CA | 2026-11-15 (Posted 26 days ago) | DereC4 |
-| Valeo | [Software Engineer Intern](https://go.vansh.nyc/1yC?utm_source=github-vansh-ouckah) | Troy, MI | 2026-11-15 (Posted 26 days ago) | DereC4 |
-| Trace3 | [Security Intern](https://go.vansh.nyc/1yN?utm_source=github-vansh-ouckah) | Irvine, CA | 2026-11-15 (Posted 26 days ago) | DereC4 |
 | Samsung Semiconductor | [SSD Firmware Development Intern](https://go.vansh.nyc/1z0?utm_source=github-vansh-ouckah) | San Jose, CA | 2026-11-15 (Posted 26 days ago) | DereC4 |
 | Reliable Robotics Corporation | [Flight Software Engineer Intern](https://go.vansh.nyc/1z1?utm_source=github-vansh-ouckah) | Mountain View, CA | 2026-11-15 (Posted 26 days ago) | DereC4 |
 | NexusOne | [Data Engineering Intern](https://go.vansh.nyc/1z2?utm_source=github-vansh-ouckah) | Atlanta, GA | 2026-11-15 (Posted 26 days ago) | DereC4 |
@@ -2997,16 +3030,7 @@ The updater uses only public career pages or public job-board endpoints. It chec
 | Bask Health | [Creative Engineering Intern](https://go.vansh.nyc/1w8?utm_source=github-vansh-ouckah) | Remote, United States | 2026-11-14 (Posted 27 days ago) | DereC4 |
 | Bask Health | [Frontend Engineer Intern, Frontend Engineering](https://go.vansh.nyc/1w9?utm_source=github-vansh-ouckah) | Remote, United States | 2026-11-14 (Posted 27 days ago) | DereC4 |
 | GIRO | [Software Development, Quality Assurance and AI Intern](https://go.vansh.nyc/1wi?utm_source=github-vansh-ouckah) | Montreal, Canada | 2026-11-14 (Posted 27 days ago) | DereC4 |
-| Cboe Global Markets | [DevOps Intern](https://go.vansh.nyc/1xz?utm_source=github-vansh-ouckah) | Overland Park, KS | 2026-11-14 (Posted 27 days ago) | DereC4 |
-| Austal USA | [Information Technology Intern](https://go.vansh.nyc/1y0?utm_source=github-vansh-ouckah) | Mobile, AL | 2026-11-14 (Posted 27 days ago) | DereC4 |
 | Capital Power | [Data Science Intern](https://go.vansh.nyc/1y1?utm_source=github-vansh-ouckah) | Edmonton, Canada | 2026-11-14 (Posted 27 days ago) | DereC4 |
-| Capital Power | [Data Analytics Intern](https://go.vansh.nyc/1y2?utm_source=github-vansh-ouckah) | Calgary, Canada | 2026-11-14 (Posted 27 days ago) | DereC4 |
-| North Atlantic Industries | [Embedded Software Engineer Intern](https://go.vansh.nyc/1y5?utm_source=github-vansh-ouckah) | Bohemia, NY | 2026-11-14 (Posted 27 days ago) | DereC4 |
-| Muon Space | [Software Engineer Intern, Information Systems](https://go.vansh.nyc/1y6?utm_source=github-vansh-ouckah) | San Jose, CA | 2026-11-14 (Posted 27 days ago) | DereC4 |
-| Atalanta | [Software Engineer Intern](https://go.vansh.nyc/1ye?utm_source=github-vansh-ouckah) | Washington, DC | 2026-11-14 (Posted 27 days ago) | DereC4 |
-| Octant Bio | [Software Engineering Intern](https://go.vansh.nyc/1yg?utm_source=github-vansh-ouckah) | Emeryville, CA | 2026-11-14 (Posted 27 days ago) | DereC4 |
-| Bask Health | [Machine Learning Engineer Intern](https://go.vansh.nyc/1yh?utm_source=github-vansh-ouckah) | Remote, United States | 2026-11-14 (Posted 27 days ago) | DereC4 |
-| Bask Health | [AI Engineering Intern](https://go.vansh.nyc/1yi?utm_source=github-vansh-ouckah) | Remote, United States | 2026-11-14 (Posted 27 days ago) | DereC4 |
 | PODS | [Operations Data Science Intern](https://go.vansh.nyc/1yX?utm_source=github-vansh-ouckah) | Clearwater, FL | 2026-11-14 (Posted 27 days ago) | DereC4 |
 | Punch Through Design | [Cloud Software Engineer Intern](https://go.vansh.nyc/1yY?utm_source=github-vansh-ouckah) | Minneapolis, MN | 2026-11-14 (Posted 27 days ago) | DereC4 |
 | StackAV | [Research Intern - Autonomy 🎓](https://job-boards.greenhouse.io/stackav/jobs/5287594007?utm_source=Simplify&ref=Simplify) | Remote in USA Pittsburgh, PA | 2026-11-14 (Posted 27 days ago) | DereC4 |
@@ -3309,7 +3333,6 @@ The updater uses only public career pages or public job-board endpoints. It chec
 | Trimble | [Software Engineering Intern](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---TN-Knoxville/Software-Engineering-Intern_R58120) | US - TN, Knoxville | 2026-11-10 (Posted 31 days ago) | Zshah |
 | Global Payments | [CyberSecurity Intern](https://tsys.wd1.myworkdayjobs.com/TSYS/job/COLUMBUS-GEORGIA/CyberSecurity-Intern_R0077068) | COLUMBUS, GEORGIA | 2026-11-10 (Posted 31 days ago) | Zshah |
 | Kiewit | [Machine Learning Intern, Kiewit Data Services](https://go.vansh.nyc/1pX) | Omaha, NE | 2026-11-10 (Posted 31 days ago) | Vansh |
-| Datadog | [Research Science Intern (PhD)](https://careers.datadoghq.com/detail/8203657/?gh_jid=8203657) | New York, New York, USA; Pittsburgh, Pennsylvania, USA | 2026-11-09 (Posted 32 days ago) | Datadog Careers |
 | Bridgestone | [Attribute Technology Engineering Spring 2027 Data Science Intern](https://www.dreamworkhq.com/job/889b4c45-2314-4347-b6e6-90538d402df8?utm_source=github&utm_campaign=gh-tech-internships) | Americas Technology Center | 2026-11-09 (Posted 32 days ago) | Dreamwork |
 | Persona AI | [Intern, Software Engineer](https://www.dreamworkhq.com/job/25794c0a-567e-405e-8524-ce700e8eee6d?utm_source=github&utm_campaign=gh-tech-internships) | Pensacola, FL or Houston, TX | 2026-11-09 (Posted 32 days ago) | Dreamwork |
 | Maxinsights | [Machine Learning Engineer Intern - Video Foundation Models & Agentic AI](https://www.dreamworkhq.com/job/3247fc37-4e64-4338-b35a-990e6c0daf03?utm_source=github&utm_campaign=gh-tech-internships) | Santa Clara | 2026-11-09 (Posted 32 days ago) | Dreamwork |
@@ -3339,6 +3362,7 @@ The updater uses only public career pages or public job-board endpoints. It chec
 | Hypertherm | [Graduate Intern - Software Security](https://hypertherm.wd503.myworkdayjobs.com/hypertherm-careers/job/Kent-WA/Graduate-Intern---Software-Security_R4136) | Kent, WA | 2026-11-09 (Posted 32 days ago) | Zshah |
 | Leidos | [Cybersecurity Analyst Intern](https://leidos.wd5.myworkdayjobs.com/External/job/Odenton-MD/Cybersecurity-Analyst-Intern_R-00196546) | Odenton, MD | 2026-11-09 (Posted 32 days ago) | Zshah |
 | Trimble | [Software Engineer Intern](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OR-Lake-Oswego/Software-Engineer-Intern_R58171) | US - OR, Lake Oswego | 2026-11-09 (Posted 32 days ago) | Zshah |
+| Viavi Solutions | [Digital Hardware Engineering Intern](https://go.vansh.nyc/1oU) | Lenexa, KS | 2026-11-09 (Posted 32 days ago) | Vansh |
 | Varian | [Application Software Developer Co-op](https://go.vansh.nyc/1p8) | Canada | 2026-11-09 (Posted 32 days ago) | Vansh |
 | Persona AI | [Humanoid Robotics Software Intern](https://go.vansh.nyc/1p9) | Pensacola, FL, Houston, TX | 2026-11-09 (Posted 32 days ago) | Vansh |
 | Epic Games | [AI Programmer Intern](https://go.vansh.nyc/1pv) | Cary, NC | 2026-11-09 (Posted 32 days ago) | Vansh |
@@ -3478,8 +3502,6 @@ The updater uses only public career pages or public job-board endpoints. It chec
 | Sun Life | [Business Operations Software Engineer 2027 Co-op](https://sunlife.wd3.myworkdayjobs.com/en-US/experienced-jobs/job/Sun-Life-Wellesley/Business-Operations-Software-Engineer-2027-Co-op_JR00128863-3) | Hartford, CT +2 | 2026-11-06 (Posted 35 days ago) | DereC4 |
 | Terranova | [AI Intern — Part-Time - Temporary - In Person](https://jobs.ashbyhq.com/Terranova/b6ce03c4-07b6-45e1-94e9-24b3ec17d942) | Berkeley, CA | 2026-11-06 (Posted 35 days ago) | DereC4 |
 | TikTok | [Al Safety Research Intern - TikTok-LLM Alignment & Agent Safety - 2027 Start - PhD](https://lifeattiktok.com/search/7703923326767483141) | San Jose, CA | 2026-11-06 (Posted 35 days ago) | DereC4 |
-| Datadog | [Software Engineering Intern](https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161) | Madrid, Spain | 2026-11-05 (Posted 36 days ago) | Datadog Careers |
-| Datadog | [Software Engineering Intern](https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186) | Paris, France | 2026-11-05 (Posted 36 days ago) | Datadog Careers |
 | Tri | [Robotics Intern, Mechanical Engineering](https://www.dreamworkhq.com/job/73b222b0-87e0-4925-89a2-5891462a74a6?utm_source=github&utm_campaign=gh-tech-internships) | Cambridge, MA | 2026-11-05 (Posted 36 days ago) | Dreamwork |
 | Stripe | [Product Design Intern](https://www.dreamworkhq.com/job/411e57d2-280c-4e9c-bc8d-d4a8fc015b8b?utm_source=github&utm_campaign=gh-tech-internships) | San Francisco, Seattle, New York City | 2026-11-05 (Posted 36 days ago) | Dreamwork |
 | Palantir | [Software Engineer, Internship - Sovereign AI Systems](https://www.dreamworkhq.com/job/ea318efa-651c-425d-9421-7a3664c72d39?utm_source=github&utm_campaign=gh-tech-internships) | New York, NY | 2026-11-05 (Posted 36 days ago) | Dreamwork |
@@ -3530,6 +3552,7 @@ The updater uses only public career pages or public job-board endpoints. It chec
 | Omya | [Data Scientist Co-op](https://go.vansh.nyc/1iz) | Cincinnati, OH | 2026-11-05 (Posted 36 days ago) | Vansh |
 | Legrand | [Firmware Engineering Intern](https://go.vansh.nyc/1iV) | Reno, NV | 2026-11-05 (Posted 36 days ago) | Vansh |
 | Western Alliance Bancorporation | [Platform Engineering Intern](https://go.vansh.nyc/1jh) | Columbus, OH | 2026-11-05 (Posted 36 days ago) | Vansh |
+| Two Six Technologies | [Research Intern](https://go.vansh.nyc/1jx) | Dayton, OH | 2026-11-05 (Posted 36 days ago) | Vansh |
 | V2X | [AI Engineer Intern](https://go.vansh.nyc/1jI) | Indianapolis, IN | 2026-11-05 (Posted 36 days ago) | Vansh |
 | Infinitive | [Technology Intern](https://go.vansh.nyc/1Qa) | Ashburn, VA | 2026-11-05 (Posted 36 days ago) | Vansh |
 | Xsolla | [Junior Frontend Developer Intern, Custom Webshop Development](https://go.vansh.nyc/1Qc) | Montreal, Canada | 2026-11-05 (Posted 36 days ago) | Vansh |
@@ -3996,7 +4019,6 @@ The updater uses only public career pages or public job-board endpoints. It chec
 | Talos Trading | [Software Engineer Intern, Dealer](https://www.dreamworkhq.com/job/3a306576-fd42-4d13-8c3d-e23ed72fb91e?utm_source=github&utm_campaign=gh-tech-internships) | New York | 2026-10-29 (Posted 43 days ago) | Dreamwork |
 | Medline | [IT Business Systems Intern - Summer 2027](https://www.dreamworkhq.com/job/184a5063-e009-4831-a1c2-5fbd8a3c0486?utm_source=github&utm_campaign=gh-tech-internships) | 2 Locations | 2026-10-29 (Posted 43 days ago) | Dreamwork |
 | Amazon | [Data Center Infrastructure Engineer Intern, Summer 2027 - Midwest / Southeast](https://www.amazon.jobs/en/jobs/10593054/data-center-infrastructure-engineer-intern-summer-2027-midwest-southeast) | Austin, Texas, USA | 2026-10-29 (Posted 43 days ago) | Zshah |
-| Parallel | [Software Engineering Intern - Embedded - Backend - Fullstack](https://boards.greenhouse.io/parallel/jobs/5275690007?gh_jid=5275690007) | Los Angeles, CA | 2026-10-29 (Posted 43 days ago) | DereC4 |
 | Emerson Electric | [Software Engineering Intern](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26010840) | Austin, TX, United States | 2026-10-29 (Posted 43 days ago) | Zshah |
 | Syntiant | [Internship - DevOps Machine Learning Infrastructure Engineer](https://apply.workable.com/syntiant/j/468B53B345/) | Irvine, California, United States | 2026-10-29 (Posted 43 days ago) | Zshah |
 | Centene | [AI Engineer Intern (Undergraduate - Summer 2027)](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/AI-Engineer-Intern--Undergraduate---Summer-2027-_1667739) | Remote-MO | 2026-10-29 (Posted 43 days ago) | Zshah |
@@ -4016,25 +4038,3 @@ The updater uses only public career pages or public job-board endpoints. It chec
 | HP Inc. | [Software Product Security Intern, HP IQ](https://go.vansh.nyc/YE) | San Francisco, CA | 2026-10-29 (Posted 43 days ago) | Vansh |
 | Ericsson | [AI and Automation Engineer Intern](https://go.vansh.nyc/YK) | Plano, TX | 2026-10-29 (Posted 43 days ago) | Vansh |
 | Boston Scientific | [AI Solutions Engineering Intern](https://go.vansh.nyc/YR) | Arden Hills, MN | 2026-10-29 (Posted 43 days ago) | Vansh |
-| KLA | [Software Engineer Intern](https://go.vansh.nyc/YS) | Milpitas, CA | 2026-10-29 (Posted 43 days ago) | Vansh |
-| Boston Scientific | [Software & Systems Testing Engineering Intern](https://go.vansh.nyc/YX) | Arden Hills, MN | 2026-10-29 (Posted 43 days ago) | Vansh |
-| Two Six Technologies | [Systems Software Engineer Intern](https://go.vansh.nyc/Z3) | Arlington, VA | 2026-10-29 (Posted 43 days ago) | Vansh |
-| Microsoft | [Applied Scientist Intern, Turing](https://go.vansh.nyc/Z4) | Redmond, WA | 2026-10-29 (Posted 43 days ago) | Vansh |
-| Micron Technology | [ASIC Digital Design Intern](https://go.vansh.nyc/Z8) | Minneapolis, MN | 2026-10-29 (Posted 43 days ago) | Vansh |
-| National Interstate Insurance | [Extreme Programming Engineer Intern](https://go.vansh.nyc/Zd) | Cincinnati, OH | 2026-10-29 (Posted 43 days ago) | Vansh |
-| National Interstate Insurance | [IT Data Intern](https://go.vansh.nyc/Zf) | Cincinnati, OH | 2026-10-29 (Posted 43 days ago) | Vansh |
-| Hewlett Packard Enterprise | [ASIC Verification Engineering Intern](https://go.vansh.nyc/Zt) | Roseville, CA | 2026-10-29 (Posted 43 days ago) | Vansh |
-| PTC | [Arena Engineering Intern](https://go.vansh.nyc/Zw) | San Mateo, CA | 2026-10-29 (Posted 43 days ago) | Vansh |
-| General Motors | [AI/ML Engineer Intern, Autonomous Vehicles](https://go.vansh.nyc/ZG) | Seattle, WA, Sunnyvale, CA | 2026-10-29 (Posted 43 days ago) | Vansh |
-| Qualcomm | [AI Software Engineering Co-op](https://go.vansh.nyc/ZK) | Toronto, Canada | 2026-10-29 (Posted 43 days ago) | Vansh |
-| Qualcomm | [AI Software Systems Co-op](https://go.vansh.nyc/ZL) | Toronto, Canada | 2026-10-29 (Posted 43 days ago) | Vansh |
-| Qualcomm | [Deep Learning Research Intern, Embodied AI Systems](https://go.vansh.nyc/ZM) | Markham, Canada | 2026-10-29 (Posted 43 days ago) | Vansh |
-| SOTI | [Software Developer Intern, XSight](https://go.vansh.nyc/ZV) | Mississauga, Canada | 2026-10-29 (Posted 43 days ago) | Vansh |
-| Vestmark Internship Program | [Cloud Engineer Co-op](https://go.vansh.nyc/100) | Wakefield, MA | 2026-10-29 (Posted 43 days ago) | Vansh |
-| Genius AI | [Engineering Intern](https://go.vansh.nyc/107) | New York, NY | 2026-10-29 (Posted 43 days ago) | Vansh |
-| Waggoner Financial | [Software Engineer Intern](https://go.vansh.nyc/109) | Lansing, MI | 2026-10-29 (Posted 43 days ago) | Vansh |
-| Synopsys | [Technical Engineer Intern](https://go.vansh.nyc/10b) | Ottawa, Canada | 2026-10-29 (Posted 43 days ago) | Vansh |
-| Mativ | [Data Science and Business Analytics Intern](https://go.vansh.nyc/11Y) | Alpharetta, GA | 2026-10-29 (Posted 43 days ago) | Vansh |
-| Nintendo | [Software Engineer Intern, Connectivity](https://go.vansh.nyc/12p) | Redmond, WA | 2026-10-29 (Posted 43 days ago) | Vansh |
-| MITRE | [AI Solutions Architect Intern](https://go.vansh.nyc/13Y) | McLean, VA | 2026-10-29 (Posted 43 days ago) | Vansh |
-| Samsung Semiconductor | [Systems Software Engineering Intern](https://go.vansh.nyc/17G) | San Jose, CA | 2026-10-29 (Posted 43 days ago) | Vansh |

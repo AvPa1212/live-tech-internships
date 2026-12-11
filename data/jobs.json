@@ -1,7 +1,55 @@
 {
-  "generated_at": "2026-12-11T04:44:15.803789+00:00",
-  "count": 6644,
+  "generated_at": "2026-12-11T21:53:38.167678+00:00",
+  "count": 6653,
   "jobs": [
+    {
+      "company": "Datadog",
+      "title": "Applied Science Intern",
+      "location": "Paris, France",
+      "url": "https://careers.datadoghq.com/detail/8181440/?gh_jid=8181440",
+      "posted_at": "2026-12-11",
+      "source": "Datadog Careers"
+    },
+    {
+      "company": "Datadog",
+      "title": "Research Science Intern (PhD)",
+      "location": "New York, New York, USA",
+      "url": "https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916",
+      "posted_at": "2026-12-11",
+      "source": "Datadog Careers"
+    },
+    {
+      "company": "Datadog",
+      "title": "Research Science Intern (PhD)",
+      "location": "New York, New York, USA; Pittsburgh, Pennsylvania, USA",
+      "url": "https://careers.datadoghq.com/detail/8203657/?gh_jid=8203657",
+      "posted_at": "2026-12-11",
+      "source": "Datadog Careers"
+    },
+    {
+      "company": "Datadog",
+      "title": "Software Engineering Intern",
+      "location": "Paris, France",
+      "url": "https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186",
+      "posted_at": "2026-12-11",
+      "source": "Datadog Careers"
+    },
+    {
+      "company": "Datadog",
+      "title": "Software Engineering Intern",
+      "location": "Madrid, Spain",
+      "url": "https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161",
+      "posted_at": "2026-12-11",
+      "source": "Datadog Careers"
+    },
+    {
+      "company": "Dropbox",
+      "title": "Global Collections Analyst Intern",
+      "location": "Remote - Ireland",
+      "url": "https://jobs.dropbox.com/listing/8471857?gh_jid=8471857",
+      "posted_at": "2026-12-11",
+      "source": "Dropbox Careers"
+    },
     {
       "company": "Lucid Motors",
       "title": "Intern, ADAS Product Benchmarking & Analytics, Summer 2027",
@@ -203,6 +251,22 @@
       "source": "Vansh"
     },
     {
+      "company": "ViaSat",
+      "title": "System Test Automation Engineer Intern",
+      "location": "Germantown, MD",
+      "url": "https://go.vansh.nyc/1XJ",
+      "posted_at": "2026-12-11",
+      "source": "Vansh"
+    },
+    {
+      "company": "BNSF Railway",
+      "title": "Tech Intern",
+      "location": "Remote, United States, Fort Worth, TX",
+      "url": "https://go.vansh.nyc/1XT",
+      "posted_at": "2026-12-11",
+      "source": "Vansh"
+    },
+    {
       "company": "Lucid Motors",
       "title": "ADAS Product Benchmarking & Analytics Intern",
       "location": "Newark, CA",
@@ -215,6 +279,94 @@
       "title": "Software Engineering Intern, Edge Engineering Client Software",
       "location": "Fremont, CA",
       "url": "https://go.vansh.nyc/1Xy",
+      "posted_at": "2026-12-11",
+      "source": "Vansh"
+    },
+    {
+      "company": "Atlas Copco Group",
+      "title": "Business Intelligence Intern",
+      "location": "Rock Hill, SC",
+      "url": "https://go.vansh.nyc/1XZ",
+      "posted_at": "2026-12-11",
+      "source": "Vansh"
+    },
+    {
+      "company": "Dana",
+      "title": "Electrical Design and Embedded Software Engineer Intern",
+      "location": "Boucherville, Canada",
+      "url": "https://go.vansh.nyc/1Y2",
+      "posted_at": "2026-12-11",
+      "source": "Vansh"
+    },
+    {
+      "company": "Allianz",
+      "title": "AIM Investment Systems Analyst Intern",
+      "location": "Minneapolis, MN",
+      "url": "https://go.vansh.nyc/1Y6",
+      "posted_at": "2026-12-11",
+      "source": "Vansh"
+    },
+    {
+      "company": "Allianz",
+      "title": "Data Science Intern",
+      "location": "Richmond, VA",
+      "url": "https://go.vansh.nyc/1Y7",
+      "posted_at": "2026-12-11",
+      "source": "Vansh"
+    },
+    {
+      "company": "FormFactor",
+      "title": "Automation Software Engineer Intern",
+      "location": "Livermore, CA",
+      "url": "https://go.vansh.nyc/1Ye",
+      "posted_at": "2026-12-11",
+      "source": "Vansh"
+    },
+    {
+      "company": "Rocket Lab",
+      "title": "Flight Software Intern",
+      "location": "Long Beach, CA",
+      "url": "https://go.vansh.nyc/1Yi",
+      "posted_at": "2026-12-11",
+      "source": "Vansh"
+    },
+    {
+      "company": "The Clearing House",
+      "title": "Infrastructure Intern, Windows & Unix Security Vulnerability Management",
+      "location": "Winston-Salem, NC",
+      "url": "https://go.vansh.nyc/1Yl",
+      "posted_at": "2026-12-11",
+      "source": "Vansh"
+    },
+    {
+      "company": "Smartsheet Job Ads",
+      "title": "Software Engineering Intern, AI Experience Team",
+      "location": "Bellevue, WA",
+      "url": "https://go.vansh.nyc/1Ym",
+      "posted_at": "2026-12-11",
+      "source": "Vansh"
+    },
+    {
+      "company": "VT Industries",
+      "title": "Software QA Intern",
+      "location": "Holstein, IA",
+      "url": "https://go.vansh.nyc/1Yo",
+      "posted_at": "2026-12-11",
+      "source": "Vansh"
+    },
+    {
+      "company": "Passive Logic",
+      "title": "Embedded Systems Engineer Intern, Wireless Product",
+      "location": "Holladay, UT",
+      "url": "https://go.vansh.nyc/1Yc",
+      "posted_at": "2026-12-11",
+      "source": "Vansh"
+    },
+    {
+      "company": "North Carolina's Electric Cooperatives",
+      "title": "Cybersecurity Intern",
+      "location": "Raleigh, NC",
+      "url": "https://go.vansh.nyc/1Yn",
       "posted_at": "2026-12-11",
       "source": "Vansh"
     },
@@ -311,6 +463,62 @@
       "title": "Classified Cyber Security Intern",
       "location": "Orlando, FL",
       "url": "https://go.vansh.nyc/1Xx",
+      "posted_at": "2026-12-11",
+      "source": "Vansh"
+    },
+    {
+      "company": "Komatsu",
+      "title": "Robotics Intern",
+      "location": "Warrendale, PA",
+      "url": "https://go.vansh.nyc/1Y4",
+      "posted_at": "2026-12-11",
+      "source": "Vansh"
+    },
+    {
+      "company": "American Family Insurance Group",
+      "title": "Application Billing Center Developer Intern",
+      "location": "Madison, WI",
+      "url": "https://go.vansh.nyc/1Y9",
+      "posted_at": "2026-12-11",
+      "source": "Vansh"
+    },
+    {
+      "company": "Allianz",
+      "title": "Digital Platforms Intern",
+      "location": "Richmond, VA",
+      "url": "https://go.vansh.nyc/1Ya",
+      "posted_at": "2026-12-11",
+      "source": "Vansh"
+    },
+    {
+      "company": "Alayacare",
+      "title": "Fullstack Developer Intern",
+      "location": "Montreal, Canada",
+      "url": "https://go.vansh.nyc/1Yd",
+      "posted_at": "2026-12-11",
+      "source": "Vansh"
+    },
+    {
+      "company": "The Clearing House",
+      "title": "Technology DevOps Intern",
+      "location": "New York, NY, Winston-Salem, NC",
+      "url": "https://go.vansh.nyc/1Yj",
+      "posted_at": "2026-12-11",
+      "source": "Vansh"
+    },
+    {
+      "company": "The Clearing House",
+      "title": "Data & AI Intern",
+      "location": "New York, NY",
+      "url": "https://go.vansh.nyc/1Yk",
+      "posted_at": "2026-12-11",
+      "source": "Vansh"
+    },
+    {
+      "company": "Eulerity",
+      "title": "Web Development Engineer Intern",
+      "location": "New York, NY",
+      "url": "https://go.vansh.nyc/1Yp",
       "posted_at": "2026-12-11",
       "source": "Vansh"
     },
@@ -1179,14 +1387,6 @@
       "source": "Stripe Careers"
     },
     {
-      "company": "Dropbox",
-      "title": "Global Collections Analyst Intern",
-      "location": "Remote - Ireland",
-      "url": "https://jobs.dropbox.com/listing/8471857?gh_jid=8471857",
-      "posted_at": "2026-12-10",
-      "source": "Dropbox Careers"
-    },
-    {
       "company": "Delta Faucet Company of Tennessee",
       "title": "Industrial Design Co-Op",
       "location": "US - Indiana - Indianapolis",
@@ -1723,12 +1923,52 @@
       "source": "DereC4"
     },
     {
+      "company": "Winklevoss Capital",
+      "title": "Software Engineering Intern",
+      "location": "New York City",
+      "url": "https://jobs.ashbyhq.com/winklevosscapital/993a02c3-0169-40e9-90d9-89ab73a4ec28",
+      "posted_at": "2026-12-10",
+      "source": "Zshah"
+    },
+    {
+      "company": "Celonis",
+      "title": "Summernaut Program - AI & Management Consulting (Value Engineering) Summer Intern",
+      "location": "New York, US, New York",
+      "url": "https://job-boards.greenhouse.io/celonis/jobs/8225282003?gh_jid=8225282003",
+      "posted_at": "2026-12-10",
+      "source": "Zshah"
+    },
+    {
       "company": "GRVTY",
       "title": "AI Scientist Intern",
       "location": "Cambridge, MA",
       "url": "https://job-boards.greenhouse.io/grvty/jobs/4538647009",
       "posted_at": "2026-12-10",
       "source": "DereC4"
+    },
+    {
+      "company": "Legend Biotech",
+      "title": "Data Science, Omics Intern",
+      "location": "Somerset, New Jersey, United States",
+      "url": "https://job-boards.greenhouse.io/legendcareers/jobs/4762567005",
+      "posted_at": "2026-12-10",
+      "source": "Zshah"
+    },
+    {
+      "company": "Legend Biotech",
+      "title": "Translational Data Science Intern",
+      "location": "Somerset, New Jersey, United States",
+      "url": "https://job-boards.greenhouse.io/legendcareers/jobs/4762580005",
+      "posted_at": "2026-12-10",
+      "source": "Zshah"
+    },
+    {
+      "company": "Legend Biotech",
+      "title": "Process Data Analyst Intern",
+      "location": "Somerset, New Jersey, United States",
+      "url": "https://job-boards.greenhouse.io/legendcareers/jobs/4762662005",
+      "posted_at": "2026-12-10",
+      "source": "Zshah"
     },
     {
       "company": "Lucid Motors",
@@ -1755,6 +1995,22 @@
       "source": "DereC4"
     },
     {
+      "company": "Planet",
+      "title": "Intern, Software Engineer - Enterprise AI",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8448489",
+      "posted_at": "2026-12-10",
+      "source": "Zshah"
+    },
+    {
+      "company": "Samsung Research America",
+      "title": "2027 Summer Intern, Software Engineer, Knox Security",
+      "location": "665 Clyde Avenue, Mountain View, CA, USA",
+      "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8976875002",
+      "posted_at": "2026-12-10",
+      "source": "Zshah"
+    },
+    {
       "company": "Smartsheet",
       "title": "Software Engineering Intern - Vsactual",
       "location": "Bellevue, WA",
@@ -1769,6 +2025,14 @@
       "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8464329?utm_source=Simplify&ref=Simplify",
       "posted_at": "2026-12-10",
       "source": "DereC4"
+    },
+    {
+      "company": "Smartsheet",
+      "title": "Software Engineering Internship, Resource Management Team",
+      "location": "Bellevue, WA, USA",
+      "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8473930",
+      "posted_at": "2026-12-10",
+      "source": "Zshah"
     },
     {
       "company": "Waymo",
@@ -1899,14 +2163,6 @@
       "source": "Vansh"
     },
     {
-      "company": "Southwest Power Pool",
-      "title": "Programmer/Developer Intern, IT Corporate Applications",
-      "location": "Little Rock, AR",
-      "url": "https://go.vansh.nyc/1Xj",
-      "posted_at": "2026-12-10",
-      "source": "Vansh"
-    },
-    {
       "company": "Mackenzie Investments",
       "title": "Data Science Intern",
       "location": "Toronto, Canada",
@@ -1939,14 +2195,6 @@
       "source": "Vansh"
     },
     {
-      "company": "Proofpoint",
-      "title": "AI Integration Intern",
-      "location": "Toronto, Canada",
-      "url": "https://go.vansh.nyc/1Xt",
-      "posted_at": "2026-12-10",
-      "source": "Vansh"
-    },
-    {
       "company": "Legend Biotech",
       "title": "Master Data Management & Governance Intern",
       "location": "Raritan, NJ",
@@ -1967,6 +2215,14 @@
       "title": "Hardware-Assisted Verification & Agentic AI Intern",
       "location": "Sunnyvale, CA",
       "url": "https://go.vansh.nyc/1Xw",
+      "posted_at": "2026-12-10",
+      "source": "Vansh"
+    },
+    {
+      "company": "VITALL",
+      "title": "Software QA Intern",
+      "location": "Remote, Canada, Toronto, Canada",
+      "url": "https://go.vansh.nyc/1Y0",
       "posted_at": "2026-12-10",
       "source": "Vansh"
     },
@@ -2119,6 +2375,22 @@
       "title": "Software Engineer Intern",
       "location": "Mansfield, TX",
       "url": "https://go.vansh.nyc/1Xm",
+      "posted_at": "2026-12-10",
+      "source": "Vansh"
+    },
+    {
+      "company": "The Clearing House",
+      "title": "Identity and Access Management Intern",
+      "location": "New York, NY",
+      "url": "https://go.vansh.nyc/1Y8",
+      "posted_at": "2026-12-10",
+      "source": "Vansh"
+    },
+    {
+      "company": "Universal Health Services",
+      "title": "Information Security Analyst Intern",
+      "location": "Tredyffrin, PA",
+      "url": "https://go.vansh.nyc/1Yf",
       "posted_at": "2026-12-10",
       "source": "Vansh"
     },
@@ -4163,6 +4435,14 @@
       "source": "DereC4"
     },
     {
+      "company": "Redapt",
+      "title": "Artificial Intelligence (AI) Intern",
+      "location": "Las Vegas, Nevada, United States",
+      "url": "https://job-boards.greenhouse.io/redapt/jobs/5507059008",
+      "posted_at": "2026-12-09",
+      "source": "Zshah"
+    },
+    {
       "company": "Smartsheet",
       "title": "Software Engineering Intern - Table Team",
       "location": "Bellevue, WA",
@@ -4247,14 +4527,6 @@
       "title": "Firmware/Software Engineer Intern",
       "location": "Cedar Rapids, IA",
       "url": "https://go.vansh.nyc/1VR",
-      "posted_at": "2026-12-09",
-      "source": "Vansh"
-    },
-    {
-      "company": "Keysight Technologies",
-      "title": "Process AI Automation Intern",
-      "location": "Austin, TX",
-      "url": "https://go.vansh.nyc/1VW",
       "posted_at": "2026-12-09",
       "source": "Vansh"
     },
@@ -4371,6 +4643,14 @@
       "source": "Vansh"
     },
     {
+      "company": "Post Holdings",
+      "title": "SAP Programming/ABAP Intern",
+      "location": "Hopkins, MN",
+      "url": "https://go.vansh.nyc/1Xl",
+      "posted_at": "2026-12-09",
+      "source": "Vansh"
+    },
+    {
       "company": "Skyworks",
       "title": "Validation Automation Intern",
       "location": "Hillsboro, OR",
@@ -4379,10 +4659,10 @@
       "source": "Vansh"
     },
     {
-      "company": "Post Holdings",
-      "title": "SAP Programming/ABAP Intern",
-      "location": "Hopkins, MN",
-      "url": "https://go.vansh.nyc/1Xl",
+      "company": "Teradyne",
+      "title": "Software Engineering Intern",
+      "location": "North Reading, MA",
+      "url": "https://go.vansh.nyc/1Y5",
       "posted_at": "2026-12-09",
       "source": "Vansh"
     },
@@ -6811,14 +7091,6 @@
       "source": "Vansh"
     },
     {
-      "company": "Haskell",
-      "title": "System Analytics Intern",
-      "location": "Atlanta, GA",
-      "url": "https://go.vansh.nyc/1UR",
-      "posted_at": "2026-12-08",
-      "source": "Vansh"
-    },
-    {
       "company": "Axcelis Technologies",
       "title": "Data Scientist Co-op",
       "location": "Beverly, MA",
@@ -6931,10 +7203,34 @@
       "source": "Vansh"
     },
     {
+      "company": "L3Harris Technologies",
+      "title": "Software/Cloud Engineer Intern",
+      "location": "Melbourne, FL",
+      "url": "https://go.vansh.nyc/1Vw",
+      "posted_at": "2026-12-08",
+      "source": "Vansh"
+    },
+    {
       "company": "Boston Scientific",
       "title": "Software Engineer Intern",
       "location": "Arden Hills, MN",
       "url": "https://go.vansh.nyc/1Vk",
+      "posted_at": "2026-12-08",
+      "source": "Vansh"
+    },
+    {
+      "company": "ATSG",
+      "title": "Data Intern",
+      "location": "United States",
+      "url": "https://go.vansh.nyc/1Yg",
+      "posted_at": "2026-12-08",
+      "source": "Vansh"
+    },
+    {
+      "company": "ATSG",
+      "title": "Digital Banking Intern",
+      "location": "Charlotte, NC",
+      "url": "https://go.vansh.nyc/1Yh",
       "posted_at": "2026-12-08",
       "source": "Vansh"
     },
@@ -7423,6 +7719,14 @@
       "title": "AI Analyst Co-op",
       "location": "Baltimore, MD",
       "url": "https://go.vansh.nyc/1TS",
+      "posted_at": "2026-12-07",
+      "source": "Vansh"
+    },
+    {
+      "company": "MerQube",
+      "title": "Financial Engineering Intern",
+      "location": "New York, NY",
+      "url": "https://go.vansh.nyc/1Ur",
       "posted_at": "2026-12-07",
       "source": "Vansh"
     },
@@ -9307,14 +9611,6 @@
       "source": "DereC4"
     },
     {
-      "company": "Diamond Foundry",
-      "title": "Front End Engineering Team Intern",
-      "location": "California, USA",
-      "url": "https://jobs.lever.co/diamondfoundry/dbc873fa-215c-4eaf-b571-49eb34f47a85",
-      "posted_at": "2026-12-05",
-      "source": "DereC4"
-    },
-    {
       "company": "Oracle",
       "title": "Software Engineer New Grad Intern - Undergrad - Full-Time",
       "location": "Nashville, TN",
@@ -9327,14 +9623,6 @@
       "title": "Data Governance Intern",
       "location": "New York, NY",
       "url": "https://go.vansh.nyc/1T8",
-      "posted_at": "2026-12-05",
-      "source": "Vansh"
-    },
-    {
-      "company": "University Corporation for Atmospheric Research",
-      "title": "NSF Unidata Student Intern",
-      "location": "Boulder, CO",
-      "url": "https://go.vansh.nyc/1T9",
       "posted_at": "2026-12-05",
       "source": "Vansh"
     },
@@ -9367,14 +9655,6 @@
       "title": "Software Engineer Intern",
       "location": "Milpitas, CA",
       "url": "https://go.vansh.nyc/1TH",
-      "posted_at": "2026-12-05",
-      "source": "Vansh"
-    },
-    {
-      "company": "Black Diamond Group",
-      "title": "Data Analyst Intern",
-      "location": "Calgary, Canada",
-      "url": "https://go.vansh.nyc/1TI",
       "posted_at": "2026-12-05",
       "source": "Vansh"
     },
@@ -9433,6 +9713,22 @@
       "url": "https://go.vansh.nyc/1S1?utm_source=github-vansh-ouckah",
       "posted_at": "2026-12-05",
       "source": "DereC4"
+    },
+    {
+      "company": "University Corporation for Atmospheric Research",
+      "title": "NSF Unidata Student Intern",
+      "location": "Boulder, CO",
+      "url": "https://go.vansh.nyc/1T9",
+      "posted_at": "2026-12-05",
+      "source": "Vansh"
+    },
+    {
+      "company": "Black Diamond Group",
+      "title": "Data Analyst Intern",
+      "location": "Calgary, Canada",
+      "url": "https://go.vansh.nyc/1TI",
+      "posted_at": "2026-12-05",
+      "source": "Vansh"
     },
     {
       "company": "Federal Reserve System",
@@ -9743,6 +10039,14 @@
       "title": "Device Engineering Intern \ud83c\udf93",
       "location": "South SF Stanford, CA",
       "url": "https://jobs.lever.co/diamondfoundry/b1099358-52d2-42e6-b49b-b55f84a1cf8a/apply?utm_source=Simplify&ref=Simplify",
+      "posted_at": "2026-12-05",
+      "source": "DereC4"
+    },
+    {
+      "company": "Diamond Foundry",
+      "title": "Front End Engineering Team Intern",
+      "location": "California, USA",
+      "url": "https://jobs.lever.co/diamondfoundry/dbc873fa-215c-4eaf-b571-49eb34f47a85",
       "posted_at": "2026-12-05",
       "source": "DereC4"
     },
@@ -10233,14 +10537,6 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8245211?gh_jid=8245211",
       "posted_at": "2026-12-04",
       "source": "Cloudflare Careers"
-    },
-    {
-      "company": "Datadog",
-      "title": "Applied Science Intern",
-      "location": "Paris, France",
-      "url": "https://careers.datadoghq.com/detail/8181440/?gh_jid=8181440",
-      "posted_at": "2026-12-04",
-      "source": "Datadog Careers"
     },
     {
       "company": "USAFacts",
@@ -12371,14 +12667,6 @@
       "source": "DereC4"
     },
     {
-      "company": "GoFundMe",
-      "title": "Decision Science Intern \ud83c\udf93",
-      "location": "SF",
-      "url": "https://job-boards.greenhouse.io/gofundme/jobs/8380488?utm_source=Simplify&ref=Simplify",
-      "posted_at": "2026-12-03",
-      "source": "DereC4"
-    },
-    {
       "company": "Moloco",
       "title": "Software Engineer Intern",
       "location": "Seattle, WA Menlo Park, CA",
@@ -12681,6 +12969,14 @@
       "url": "https://go.vansh.nyc/1RQ",
       "posted_at": "2026-12-03",
       "source": "Vansh"
+    },
+    {
+      "company": "GoFundMe",
+      "title": "Decision Science Intern \ud83c\udf93",
+      "location": "SF",
+      "url": "https://job-boards.greenhouse.io/gofundme/jobs/8380488?utm_source=Simplify&ref=Simplify",
+      "posted_at": "2026-12-03",
+      "source": "DereC4"
     },
     {
       "company": "Netflix",
@@ -13491,6 +13787,14 @@
       "source": "Dreamwork"
     },
     {
+      "company": "Emerson Collective",
+      "title": "Summer Intern, XQ Institute: Education Programming",
+      "location": "Oakland, CA",
+      "url": "https://jobs.lever.co/emersoncollective/0f25cff3-9909-4ed2-a01a-f4b49dd4c56e",
+      "posted_at": "2026-12-02",
+      "source": "Zshah"
+    },
+    {
       "company": "Empire State Realty Trust",
       "title": "Network & Infrastructure Intern",
       "location": "New York, New York, United States",
@@ -13627,14 +13931,6 @@
       "source": "Vansh"
     },
     {
-      "company": "AQR Capital Management",
-      "title": "Arbitrage Micro-Intern",
-      "location": "Greenwich, CT",
-      "url": "https://go.vansh.nyc/1OU",
-      "posted_at": "2026-12-02",
-      "source": "Vansh"
-    },
-    {
       "company": "ISO New England",
       "title": "Student Intern, Market Analysis Tool",
       "location": "Holyoke, MA",
@@ -13647,14 +13943,6 @@
       "title": "Technology Intern",
       "location": "Chicago, CT",
       "url": "https://go.vansh.nyc/1OY",
-      "posted_at": "2026-12-02",
-      "source": "Vansh"
-    },
-    {
-      "company": "John Deere",
-      "title": "Part-Time Student Intern, Data Science and Analytics",
-      "location": "Urbandale, IA, Austin, TX",
-      "url": "https://go.vansh.nyc/1P0",
       "posted_at": "2026-12-02",
       "source": "Vansh"
     },
@@ -13889,6 +14177,14 @@
       "url": "https://go.vansh.nyc/1N5?utm_source=github-vansh-ouckah",
       "posted_at": "2026-12-02",
       "source": "DereC4"
+    },
+    {
+      "company": "John Deere",
+      "title": "Part-Time Student Intern, Data Science and Analytics",
+      "location": "Urbandale, IA, Austin, TX",
+      "url": "https://go.vansh.nyc/1P0",
+      "posted_at": "2026-12-02",
+      "source": "Vansh"
     },
     {
       "company": "RTX",
@@ -14827,12 +15123,12 @@
       "source": "Vansh"
     },
     {
-      "company": "Datadog",
-      "title": "Research Science Intern (PhD)",
-      "location": "New York, New York, USA",
-      "url": "https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916",
-      "posted_at": "2026-11-30",
-      "source": "Datadog Careers"
+      "company": "Lockheed Martin",
+      "title": "Software Engineer Intern, OOP",
+      "location": "Huntsville, AL",
+      "url": "https://go.vansh.nyc/1Yb",
+      "posted_at": "2026-12-01",
+      "source": "Vansh"
     },
     {
       "company": "Tri",
@@ -17011,14 +17307,6 @@
       "source": "Vansh"
     },
     {
-      "company": "Xona Space",
-      "title": "Software Engineering Intern, Engineering Productivity",
-      "location": "Burlingame, CA",
-      "url": "https://go.vansh.nyc/1Jx",
-      "posted_at": "2026-11-25",
-      "source": "Vansh"
-    },
-    {
       "company": "Danaher Corporation",
       "title": "Software Engineering Intern",
       "location": "Chaska, MN",
@@ -17667,6 +17955,14 @@
       "source": "Zshah"
     },
     {
+      "company": "Emerson Collective",
+      "title": "Summer Intern, Technology: Cyber Operations",
+      "location": "Washington, D.C.",
+      "url": "https://jobs.lever.co/emersoncollective/05b4d15a-6515-4600-8dbe-c20b4cce8d27",
+      "posted_at": "2026-11-24",
+      "source": "Zshah"
+    },
+    {
       "company": "BEUMER Group",
       "title": "AI Development Intern",
       "location": "Somerset, New Jersey, United States",
@@ -18091,14 +18387,6 @@
       "source": "Vansh"
     },
     {
-      "company": "Illumio",
-      "title": "Engineering Intern, Security Platforms",
-      "location": "Sunnyvale, CA",
-      "url": "https://go.vansh.nyc/1HB",
-      "posted_at": "2026-11-23",
-      "source": "Vansh"
-    },
-    {
       "company": "MITRE",
       "title": "Cyber Operations Engineer Intern",
       "location": "McLean, VA",
@@ -18167,6 +18455,14 @@
       "title": "Junior Security Administrator Intern",
       "location": "Sainte-Anne-de-Bellevue, Canada",
       "url": "https://go.vansh.nyc/1GI",
+      "posted_at": "2026-11-23",
+      "source": "Vansh"
+    },
+    {
+      "company": "Illumio",
+      "title": "Engineering Intern, Security Platforms",
+      "location": "Sunnyvale, CA",
+      "url": "https://go.vansh.nyc/1HB",
       "posted_at": "2026-11-23",
       "source": "Vansh"
     },
@@ -20203,14 +20499,6 @@
       "source": "Vansh"
     },
     {
-      "company": "TransUnion",
-      "title": "Data Science & Analytics Intern",
-      "location": "Chicago, IL",
-      "url": "https://go.vansh.nyc/1Ea",
-      "posted_at": "2026-11-20",
-      "source": "Vansh"
-    },
-    {
       "company": "Illinois Tool Works",
       "title": "Software Engineering Intern",
       "location": "Appleton, WI",
@@ -20337,6 +20625,14 @@
       "url": "https://go.vansh.nyc/1Cy?utm_source=github-vansh-ouckah",
       "posted_at": "2026-11-20",
       "source": "DereC4"
+    },
+    {
+      "company": "TransUnion",
+      "title": "Data Science & Analytics Intern",
+      "location": "Chicago, IL",
+      "url": "https://go.vansh.nyc/1Ea",
+      "posted_at": "2026-11-20",
+      "source": "Vansh"
     },
     {
       "company": "Camping World",
@@ -20961,6 +21257,14 @@
       "url": "https://job-boards.greenhouse.io/pacificfusion/jobs/4505668009",
       "posted_at": "2026-11-19",
       "source": "DereC4"
+    },
+    {
+      "company": "Emerson Collective",
+      "title": "Summer Intern, Technology: CRM AI Enablement",
+      "location": "New York, NY",
+      "url": "https://jobs.lever.co/emersoncollective/1e5ff080-8cf0-44e8-99cc-5beffd70daa9",
+      "posted_at": "2026-11-19",
+      "source": "Zshah"
     },
     {
       "company": "Texas Instruments",
@@ -23035,30 +23339,6 @@
       "source": "Zshah"
     },
     {
-      "company": "General Dynamics Information Technology",
-      "title": "JMSC-P Boundary Enclave Administrator Intern \ud83c\uddfa\ud83c\uddf8",
-      "location": "Schofield, HI",
-      "url": "https://go.vansh.nyc/1y7?utm_source=github-vansh-ouckah",
-      "posted_at": "2026-11-15",
-      "source": "DereC4"
-    },
-    {
-      "company": "ASML",
-      "title": "Data Scientist Intern",
-      "location": "Wilton, CT",
-      "url": "https://go.vansh.nyc/1yl?utm_source=github-vansh-ouckah",
-      "posted_at": "2026-11-15",
-      "source": "DereC4"
-    },
-    {
-      "company": "TikTok",
-      "title": "Machine Learning Engineer Intern, Data-Global E-Commerce-Search",
-      "location": "San Jose, CA",
-      "url": "https://go.vansh.nyc/1ym?utm_source=github-vansh-ouckah",
-      "posted_at": "2026-11-15",
-      "source": "DereC4"
-    },
-    {
       "company": "Origin Bank",
       "title": "Cybersecurity Intern",
       "location": "Ruston, LA",
@@ -23087,22 +23367,6 @@
       "title": "Compiler Engineer Intern",
       "location": "San Jose, CA",
       "url": "https://go.vansh.nyc/1yw?utm_source=github-vansh-ouckah",
-      "posted_at": "2026-11-15",
-      "source": "DereC4"
-    },
-    {
-      "company": "Valeo",
-      "title": "Software Engineer Intern",
-      "location": "Troy, MI",
-      "url": "https://go.vansh.nyc/1yC?utm_source=github-vansh-ouckah",
-      "posted_at": "2026-11-15",
-      "source": "DereC4"
-    },
-    {
-      "company": "Trace3",
-      "title": "Security Intern",
-      "location": "Irvine, CA",
-      "url": "https://go.vansh.nyc/1yN?utm_source=github-vansh-ouckah",
       "posted_at": "2026-11-15",
       "source": "DereC4"
     },
@@ -23675,82 +23939,10 @@
       "source": "DereC4"
     },
     {
-      "company": "Cboe Global Markets",
-      "title": "DevOps Intern",
-      "location": "Overland Park, KS",
-      "url": "https://go.vansh.nyc/1xz?utm_source=github-vansh-ouckah",
-      "posted_at": "2026-11-14",
-      "source": "DereC4"
-    },
-    {
-      "company": "Austal USA",
-      "title": "Information Technology Intern",
-      "location": "Mobile, AL",
-      "url": "https://go.vansh.nyc/1y0?utm_source=github-vansh-ouckah",
-      "posted_at": "2026-11-14",
-      "source": "DereC4"
-    },
-    {
       "company": "Capital Power",
       "title": "Data Science Intern",
       "location": "Edmonton, Canada",
       "url": "https://go.vansh.nyc/1y1?utm_source=github-vansh-ouckah",
-      "posted_at": "2026-11-14",
-      "source": "DereC4"
-    },
-    {
-      "company": "Capital Power",
-      "title": "Data Analytics Intern",
-      "location": "Calgary, Canada",
-      "url": "https://go.vansh.nyc/1y2?utm_source=github-vansh-ouckah",
-      "posted_at": "2026-11-14",
-      "source": "DereC4"
-    },
-    {
-      "company": "North Atlantic Industries",
-      "title": "Embedded Software Engineer Intern",
-      "location": "Bohemia, NY",
-      "url": "https://go.vansh.nyc/1y5?utm_source=github-vansh-ouckah",
-      "posted_at": "2026-11-14",
-      "source": "DereC4"
-    },
-    {
-      "company": "Muon Space",
-      "title": "Software Engineer Intern, Information Systems",
-      "location": "San Jose, CA",
-      "url": "https://go.vansh.nyc/1y6?utm_source=github-vansh-ouckah",
-      "posted_at": "2026-11-14",
-      "source": "DereC4"
-    },
-    {
-      "company": "Atalanta",
-      "title": "Software Engineer Intern",
-      "location": "Washington, DC",
-      "url": "https://go.vansh.nyc/1ye?utm_source=github-vansh-ouckah",
-      "posted_at": "2026-11-14",
-      "source": "DereC4"
-    },
-    {
-      "company": "Octant Bio",
-      "title": "Software Engineering Intern",
-      "location": "Emeryville, CA",
-      "url": "https://go.vansh.nyc/1yg?utm_source=github-vansh-ouckah",
-      "posted_at": "2026-11-14",
-      "source": "DereC4"
-    },
-    {
-      "company": "Bask Health",
-      "title": "Machine Learning Engineer Intern",
-      "location": "Remote, United States",
-      "url": "https://go.vansh.nyc/1yh?utm_source=github-vansh-ouckah",
-      "posted_at": "2026-11-14",
-      "source": "DereC4"
-    },
-    {
-      "company": "Bask Health",
-      "title": "AI Engineering Intern",
-      "location": "Remote, United States",
-      "url": "https://go.vansh.nyc/1yi?utm_source=github-vansh-ouckah",
       "posted_at": "2026-11-14",
       "source": "DereC4"
     },
@@ -26171,14 +26363,6 @@
       "source": "Vansh"
     },
     {
-      "company": "Datadog",
-      "title": "Research Science Intern (PhD)",
-      "location": "New York, New York, USA; Pittsburgh, Pennsylvania, USA",
-      "url": "https://careers.datadoghq.com/detail/8203657/?gh_jid=8203657",
-      "posted_at": "2026-11-09",
-      "source": "Datadog Careers"
-    },
-    {
       "company": "Bridgestone",
       "title": "Attribute Technology Engineering Spring 2027 Data Science Intern",
       "location": "Americas Technology Center",
@@ -26409,6 +26593,14 @@
       "url": "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OR-Lake-Oswego/Software-Engineer-Intern_R58171",
       "posted_at": "2026-11-09",
       "source": "Zshah"
+    },
+    {
+      "company": "Viavi Solutions",
+      "title": "Digital Hardware Engineering Intern",
+      "location": "Lenexa, KS",
+      "url": "https://go.vansh.nyc/1oU",
+      "posted_at": "2026-11-09",
+      "source": "Vansh"
     },
     {
       "company": "Varian",
@@ -27523,22 +27715,6 @@
       "source": "DereC4"
     },
     {
-      "company": "Datadog",
-      "title": "Software Engineering Intern",
-      "location": "Madrid, Spain",
-      "url": "https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161",
-      "posted_at": "2026-11-05",
-      "source": "Datadog Careers"
-    },
-    {
-      "company": "Datadog",
-      "title": "Software Engineering Intern",
-      "location": "Paris, France",
-      "url": "https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186",
-      "posted_at": "2026-11-05",
-      "source": "Datadog Careers"
-    },
-    {
       "company": "Tri",
       "title": "Robotics Intern, Mechanical Engineering",
       "location": "Cambridge, MA",
@@ -27935,6 +28111,14 @@
       "title": "Platform Engineering Intern",
       "location": "Columbus, OH",
       "url": "https://go.vansh.nyc/1jh",
+      "posted_at": "2026-11-05",
+      "source": "Vansh"
+    },
+    {
+      "company": "Two Six Technologies",
+      "title": "Research Intern",
+      "location": "Dayton, OH",
+      "url": "https://go.vansh.nyc/1jx",
       "posted_at": "2026-11-05",
       "source": "Vansh"
     },
@@ -31667,14 +31851,6 @@
       "source": "Zshah"
     },
     {
-      "company": "Parallel",
-      "title": "Software Engineering Intern - Embedded - Backend - Fullstack",
-      "location": "Los Angeles, CA",
-      "url": "https://boards.greenhouse.io/parallel/jobs/5275690007?gh_jid=5275690007",
-      "posted_at": "2026-10-29",
-      "source": "DereC4"
-    },
-    {
       "company": "Emerson Electric",
       "title": "Software Engineering Intern",
       "location": "Austin, TX, United States",
@@ -32055,6 +32231,14 @@
       "title": "Research Scientist Intern - Generative Recommendation Systems - PhD",
       "location": "Menlo Park, CA",
       "url": "https://www.metacareers.com/jobs/3265378000517806",
+      "posted_at": "2026-10-29",
+      "source": "DereC4"
+    },
+    {
+      "company": "Parallel",
+      "title": "Software Engineering Intern - Embedded - Backend - Fullstack",
+      "location": "Los Angeles, CA",
+      "url": "https://boards.greenhouse.io/parallel/jobs/5275690007?gh_jid=5275690007",
       "posted_at": "2026-10-29",
       "source": "DereC4"
     },
@@ -32495,14 +32679,6 @@
       "title": "Research Intern, Robotics Data - Real-to-Sim",
       "location": "San Francisco, CA",
       "url": "https://go.vansh.nyc/Xy",
-      "posted_at": "2026-10-28",
-      "source": "Vansh"
-    },
-    {
-      "company": "Lila Sciences",
-      "title": "Structuring Scientific Data for Discovery Co-op",
-      "location": "Cambridge, MA, San Francisco, CA",
-      "url": "https://go.vansh.nyc/XH",
       "posted_at": "2026-10-28",
       "source": "Vansh"
     },
@@ -32995,14 +33171,6 @@
       "source": "Zshah"
     },
     {
-      "company": "Johns Hopkins APL",
-      "title": "Cybersecurity Software Developer Intern",
-      "location": "Laurel, MD",
-      "url": "https://go.vansh.nyc/UB",
-      "posted_at": "2026-10-27",
-      "source": "Vansh"
-    },
-    {
       "company": "Lockheed Martin",
       "title": "Software Engineer Intern",
       "location": "Huntsville, AL",
@@ -33411,42 +33579,10 @@
       "source": "Zshah"
     },
     {
-      "company": "Standard Aero",
-      "title": "HR AI & Process Innovation Intern",
-      "location": "Scottsdale, AZ, United States",
-      "url": "https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10369",
-      "posted_at": "2026-10-26",
-      "source": "Zshah"
-    },
-    {
       "company": "onsemi",
       "title": "Summer 2027 - AI & Data Science Intern",
       "location": "San Jose, CA, United States",
       "url": "https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506468",
-      "posted_at": "2026-10-26",
-      "source": "Zshah"
-    },
-    {
-      "company": "Analog Devices",
-      "title": "DevOps Co-Op",
-      "location": "US, MA, Boston",
-      "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Boston/DevOps-Co-Op_R267690",
-      "posted_at": "2026-10-26",
-      "source": "Zshah"
-    },
-    {
-      "company": "Analog Devices",
-      "title": "Embedded Systems Co-Op",
-      "location": "US, MA, Boston",
-      "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Boston/Embedded-Systems-Co-Op_R267689",
-      "posted_at": "2026-10-26",
-      "source": "Zshah"
-    },
-    {
-      "company": "Axos Bank",
-      "title": "Data Analyst Intern",
-      "location": "Omaha, NE",
-      "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/Omaha-NE/Data-Intern_JR5642",
       "posted_at": "2026-10-26",
       "source": "Zshah"
     },
@@ -33507,14 +33643,6 @@
       "source": "Zshah"
     },
     {
-      "company": "Generac",
-      "title": "Intern AI Engineering",
-      "location": "Waukesha, WI - USA",
-      "url": "https://generac.wd5.myworkdayjobs.com/external/job/Waukesha-WI---USA/Intern-AI-Engineering_JR17736",
-      "posted_at": "2026-10-26",
-      "source": "Zshah"
-    },
-    {
       "company": "Highmark Health",
       "title": "Summer 2027 Cyber Risk Management Analyst Undergraduate Intern",
       "location": "Camp Hill PA, 17011, Center Street Building 1B",
@@ -33571,26 +33699,10 @@
       "source": "Zshah"
     },
     {
-      "company": "Prologis",
-      "title": "AI and Automation (IT) Intern",
-      "location": "Denver, Colorado",
-      "url": "https://prologis.wd5.myworkdayjobs.com/Prologis_External_Careers/job/Denver-Colorado/AI-and-Automation--IT--Intern_R6883",
-      "posted_at": "2026-10-26",
-      "source": "Zshah"
-    },
-    {
       "company": "PTC",
       "title": "Onshape Software Engineer Intern (Summer 2027)",
       "location": "Boston, MA, USA",
       "url": "https://ptc.wd1.myworkdayjobs.com/ptc/job/Boston-MA-USA/Software-Engineer-Intern--Summer-2027-_JR112943",
-      "posted_at": "2026-10-26",
-      "source": "Zshah"
-    },
-    {
-      "company": "Valmont",
-      "title": "Operations Data Analyst Intern",
-      "location": "Valley NE",
-      "url": "https://valmont.wd1.myworkdayjobs.com/ValmontCareers/job/Valley-NE/Operations-Data-Analyst-Intern_R29224",
       "posted_at": "2026-10-26",
       "source": "Zshah"
     },
@@ -35115,14 +35227,6 @@
       "source": "Zshah"
     },
     {
-      "company": "Uline",
-      "title": "Database Administrator Intern",
-      "location": "Pleasant Prairie, WI, Milwaukee, WI, Waukegan, IL, Glenview, IL, Kenosha, WI",
-      "url": "https://go.vansh.nyc/eF",
-      "posted_at": "2026-10-22",
-      "source": "Vansh"
-    },
-    {
       "company": "Aptiv",
       "title": "Software Development Intern",
       "location": "Troy, MI",
@@ -35207,6 +35311,14 @@
       "title": "SDET Intern",
       "location": "Dallas, TX",
       "url": "https://go.vansh.nyc/eE",
+      "posted_at": "2026-10-22",
+      "source": "Vansh"
+    },
+    {
+      "company": "Uline",
+      "title": "Database Administrator Intern",
+      "location": "Pleasant Prairie, WI, Milwaukee, WI, Waukegan, IL, Glenview, IL, Kenosha, WI",
+      "url": "https://go.vansh.nyc/eF",
       "posted_at": "2026-10-22",
       "source": "Vansh"
     },
@@ -35787,14 +35899,6 @@
       "source": "Vansh"
     },
     {
-      "company": "DP World",
-      "title": "Application Analyst Intern",
-      "location": "Itasca, IL",
-      "url": "https://go.vansh.nyc/dt",
-      "posted_at": "2026-10-21",
-      "source": "Vansh"
-    },
-    {
       "company": "Aerospace Corporation",
       "title": "Digital Communication Intern",
       "location": "El Segundo, CA",
@@ -35823,6 +35927,14 @@
       "title": "Software Engineer Intern",
       "location": "Salt Lake City, UT",
       "url": "https://go.vansh.nyc/dR",
+      "posted_at": "2026-10-21",
+      "source": "Vansh"
+    },
+    {
+      "company": "Metalenz",
+      "title": "Camera Software Intern",
+      "location": "Boston, MA",
+      "url": "https://go.vansh.nyc/dT",
       "posted_at": "2026-10-21",
       "source": "Vansh"
     },
@@ -36887,14 +36999,6 @@
       "title": "Software Engineering Co-op, Product Development Portal",
       "location": "Palo Alto, CA",
       "url": "https://go.vansh.nyc/RD",
-      "posted_at": "2026-10-18",
-      "source": "Vansh"
-    },
-    {
-      "company": "Rivian",
-      "title": "Software Engineering Co-op, Enterprise Applications",
-      "location": "Normal, IL",
-      "url": "https://go.vansh.nyc/RG",
       "posted_at": "2026-10-18",
       "source": "Vansh"
     },
@@ -43316,14 +43420,6 @@
     },
     {
       "company": "Rivian",
-      "title": "Software Engineer Co-op, Enterprise Applications",
-      "location": "Normal, IL",
-      "url": "https://go.vansh.nyc/Jd",
-      "posted_at": "2026-09-22",
-      "source": "Vansh"
-    },
-    {
-      "company": "Rivian",
       "title": "Software Engineer Co-op, Product Development Portal",
       "location": "Palo Alto, CA",
       "url": "https://go.vansh.nyc/Je",
@@ -43335,14 +43431,6 @@
       "title": "Hardware Engineering Intern",
       "location": "New York, NY",
       "url": "https://go.vansh.nyc/Jg",
-      "posted_at": "2026-09-22",
-      "source": "Vansh"
-    },
-    {
-      "company": "Amazon",
-      "title": "Security Engineer Intern",
-      "location": "Seattle, WA",
-      "url": "https://go.vansh.nyc/1yo",
       "posted_at": "2026-09-22",
       "source": "Vansh"
     },
@@ -51867,22 +51955,6 @@
       "source": "Dreamwork"
     },
     {
-      "company": "Virtu Financial",
-      "title": "2027 Internship - Frontend Engineer (UI)",
-      "location": "New York",
-      "url": "https://job-boards.greenhouse.io/virtu/jobs/8657500002",
-      "posted_at": "2026-07-21",
-      "source": "Zshah"
-    },
-    {
-      "company": "Axon",
-      "title": "2027 US Software Engineering Internship",
-      "location": "Seattle, Washington, United States",
-      "url": "https://job-boards.greenhouse.io/axontalentcommunity/jobs/7837133003",
-      "posted_at": "2026-07-20",
-      "source": "Zshah"
-    },
-    {
       "company": "Chicago Trading Company",
       "title": "Software Engineering Internship - Summer 2027",
       "location": "Chicago, Illinois, United States",
@@ -53052,6 +53124,30 @@
     },
     {
       "company": "Amazon",
+      "title": "2027 Software Dev Engineer Intern - Edinburgh",
+      "location": "GB, MLN, Edinburgh",
+      "url": "https://www.amazon.jobs/en/jobs/10626930/2027-software-dev-engineer-intern-edinburgh",
+      "posted_at": null,
+      "source": "Amazon Jobs"
+    },
+    {
+      "company": "Amazon",
+      "title": "Associate Engagement Manager Intern, AWS Professional Services",
+      "location": "US, VA, Arlington",
+      "url": "https://www.amazon.jobs/en/jobs/10627154/associate-engagement-manager-intern-aws-professional-services",
+      "posted_at": null,
+      "source": "Amazon Jobs"
+    },
+    {
+      "company": "Amazon",
+      "title": "Associate Engagement Manager Intern- National Security, AWS Professional Services",
+      "location": "US, VA, Arlington",
+      "url": "https://www.amazon.jobs/en/jobs/10627155/associate-engagement-manager-intern-national-security-aws-professional-services",
+      "posted_at": null,
+      "source": "Amazon Jobs"
+    },
+    {
+      "company": "Amazon",
       "title": "Operations & Logistics Internship, Amazon Logistics",
       "location": "CZ, Dobroviz",
       "url": "https://www.amazon.jobs/en/jobs/10625632/operations-logistics-internship-amazon-logistics",
@@ -53063,6 +53159,14 @@
       "title": "Associate Delivery Consultant Intern, Professional Services A2C Delivery 2027",
       "location": "GB, London",
       "url": "https://www.amazon.jobs/en/jobs/10625337/associate-delivery-consultant-intern-professional-services-a2c-delivery-2027",
+      "posted_at": null,
+      "source": "Amazon Jobs"
+    },
+    {
+      "company": "Amazon",
+      "title": "Creative Assistant Intern, Prime Video & Amazon MGM Studios \u2013 Summer 2027",
+      "location": "US, CA, Culver City",
+      "url": "https://www.amazon.jobs/en/jobs/10627301/creative-assistant-intern-prime-video-amazon-mgm-studios-summer-2027",
       "posted_at": null,
       "source": "Amazon Jobs"
     },
@@ -53095,38 +53199,6 @@
       "title": "Risk Specialist Intern 2027",
       "location": "NL, Amsterdam",
       "url": "https://www.amazon.jobs/en/jobs/10621841/risk-specialist-intern-2027",
-      "posted_at": null,
-      "source": "Amazon Jobs"
-    },
-    {
-      "company": "Amazon",
-      "title": "Hardware Development Intern, RIVR",
-      "location": "CH, Zurich",
-      "url": "https://www.amazon.jobs/en/jobs/10623064/hardware-development-intern-rivr",
-      "posted_at": null,
-      "source": "Amazon Jobs"
-    },
-    {
-      "company": "Amazon",
-      "title": "SLAM / Computer Vision Intern, RIVR",
-      "location": "CH, Zurich",
-      "url": "https://www.amazon.jobs/en/jobs/10625663/slam-computer-vision-intern-rivr",
-      "posted_at": null,
-      "source": "Amazon Jobs"
-    },
-    {
-      "company": "Amazon",
-      "title": "Software Development Engineer Intern - 2027, Shenzhen",
-      "location": "CN, 44, Shenzhen",
-      "url": "https://www.amazon.jobs/en/jobs/10621716/software-development-engineer-intern-2027-shenzhen",
-      "posted_at": null,
-      "source": "Amazon Jobs"
-    },
-    {
-      "company": "Amazon",
-      "title": "Software Development Engineer Intern - 2027, Shanghai",
-      "location": "CN, 31, Shanghai",
-      "url": "https://www.amazon.jobs/en/jobs/10621714/software-development-engineer-intern-2027-shanghai",
       "posted_at": null,
       "source": "Amazon Jobs"
     },
