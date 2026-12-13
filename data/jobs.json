@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T04:19:04.301495+00:00",
-  "count": 6649,
+  "generated_at": "2026-12-13T19:29:02.618615+00:00",
+  "count": 6640,
   "jobs": [
     {
       "company": "iCapital Network",
@@ -49,6 +49,54 @@
       "url": "https://jobs.lever.co/woven-by-toyota/11749443-9b77-4ab9-8f88-3a60a73fcbcd",
       "posted_at": "2026-12-13",
       "source": "DereC4"
+    },
+    {
+      "company": "CarMax",
+      "title": "Technology Intern, Auto Finance Credit",
+      "location": "Richmond, VA",
+      "url": "https://go.vansh.nyc/1Z1",
+      "posted_at": "2026-12-13",
+      "source": "Vansh"
+    },
+    {
+      "company": "Siemens Digital Industries Software",
+      "title": "Strategic Student Program Software Development Intern, Eda Hav",
+      "location": "Burlington, MA",
+      "url": "https://go.vansh.nyc/1Zh",
+      "posted_at": "2026-12-13",
+      "source": "Vansh"
+    },
+    {
+      "company": "Siemens Digital Industries Software",
+      "title": "Strategic Student Program Software Development Intern, Eda",
+      "location": "Burlington, MA",
+      "url": "https://go.vansh.nyc/1Zk",
+      "posted_at": "2026-12-13",
+      "source": "Vansh"
+    },
+    {
+      "company": "Siemens Digital Industries Software",
+      "title": "Strategic Student Program Software Quality Assurance Intern, Ebs",
+      "location": "Huntsville, AL",
+      "url": "https://go.vansh.nyc/1Zl",
+      "posted_at": "2026-12-13",
+      "source": "Vansh"
+    },
+    {
+      "company": "Siemens Digital Industries Software",
+      "title": "Strategic Student Program Software Development Intern, Lcs",
+      "location": "Troy, MI",
+      "url": "https://go.vansh.nyc/1Zi",
+      "posted_at": "2026-12-13",
+      "source": "Vansh"
+    },
+    {
+      "company": "Siemens Digital Industries Software",
+      "title": "Strategic Student Program Software Development Intern, Lcs",
+      "location": "Livonia, MI",
+      "url": "https://go.vansh.nyc/1Zj",
+      "posted_at": "2026-12-13",
+      "source": "Vansh"
     },
     {
       "company": "Forward Networks",
@@ -113,6 +161,22 @@
       "url": "https://go.vansh.nyc/1Wf?utm_source=github-vansh-ouckah",
       "posted_at": "2026-12-13",
       "source": "DereC4"
+    },
+    {
+      "company": "CarMax",
+      "title": "Technology Intern, Auto Finance",
+      "location": "Atlanta, GA",
+      "url": "https://go.vansh.nyc/1Zc",
+      "posted_at": "2026-12-13",
+      "source": "Vansh"
+    },
+    {
+      "company": "United Imaging",
+      "title": "AI Engineer Intern",
+      "location": "Bellevue, WA",
+      "url": "https://go.vansh.nyc/1Zg",
+      "posted_at": "2026-12-13",
+      "source": "Vansh"
     },
     {
       "company": "ASML",
@@ -1215,6 +1279,14 @@
       "title": "Product Manager Intern, Innovation",
       "location": "San Francisco, CA",
       "url": "https://go.vansh.nyc/1YY",
+      "posted_at": "2026-12-12",
+      "source": "Vansh"
+    },
+    {
+      "company": "Tarrant Regional Water District",
+      "title": "Cyber Security Student Assistant Intern",
+      "location": "Fort Worth, TX",
+      "url": "https://go.vansh.nyc/1Z0",
       "posted_at": "2026-12-12",
       "source": "Vansh"
     },
@@ -3339,6 +3411,46 @@
       "source": "Vansh"
     },
     {
+      "company": "Port Authority NY NJ",
+      "title": "Data Analysis & Performance Reporting Intern",
+      "location": "Jersey City, NJ",
+      "url": "https://go.vansh.nyc/1Z2",
+      "posted_at": "2026-12-11",
+      "source": "Vansh"
+    },
+    {
+      "company": "Siemens",
+      "title": "Software & Quality Assurance Intern, EBS",
+      "location": "Huntsville, AL",
+      "url": "https://go.vansh.nyc/1Z7",
+      "posted_at": "2026-12-11",
+      "source": "Vansh"
+    },
+    {
+      "company": "M3 Insurance Solutions",
+      "title": "Cybersecurity Intern",
+      "location": "Wauwatosa, WI, Madison, WI",
+      "url": "https://go.vansh.nyc/1Z8",
+      "posted_at": "2026-12-11",
+      "source": "Vansh"
+    },
+    {
+      "company": "Crocs and HEYDUDE",
+      "title": "Cybersecurity Intern",
+      "location": "Broomfield, CO",
+      "url": "https://go.vansh.nyc/1Za",
+      "posted_at": "2026-12-11",
+      "source": "Vansh"
+    },
+    {
+      "company": "Koch Industries",
+      "title": "Software Engineer Co-op",
+      "location": "Wichita, KS",
+      "url": "https://go.vansh.nyc/1Zb",
+      "posted_at": "2026-12-11",
+      "source": "Vansh"
+    },
+    {
       "company": "KPMG",
       "title": "Cyber Security Intern, Risk Services",
       "location": "Montreal, Canada",
@@ -3623,6 +3735,14 @@
       "title": "Software Engineer Intern, Firmware",
       "location": "El Segundo, CA",
       "url": "https://go.vansh.nyc/1Yz",
+      "posted_at": "2026-12-11",
+      "source": "Vansh"
+    },
+    {
+      "company": "Crocs and HEYDUDE",
+      "title": "Business Intelligence Intern",
+      "location": "Broomfield, CO",
+      "url": "https://go.vansh.nyc/1Z9",
       "posted_at": "2026-12-11",
       "source": "Vansh"
     },
@@ -5651,6 +5771,22 @@
       "source": "Vansh"
     },
     {
+      "company": "B. Braun Group",
+      "title": "Software Engineering Intern",
+      "location": "Allentown, PA",
+      "url": "https://go.vansh.nyc/1Z5",
+      "posted_at": "2026-12-10",
+      "source": "Vansh"
+    },
+    {
+      "company": "Menasha Corporation",
+      "title": "Data Analyst Intern",
+      "location": "Neenah, WI",
+      "url": "https://go.vansh.nyc/1Zd",
+      "posted_at": "2026-12-10",
+      "source": "Vansh"
+    },
+    {
       "company": "Squarepoint Capital",
       "title": "Software Developer Intern",
       "location": "Montreal, Canada",
@@ -5735,6 +5871,22 @@
       "title": "Identity and Access Management Intern",
       "location": "New York, NY",
       "url": "https://go.vansh.nyc/1Y8",
+      "posted_at": "2026-12-10",
+      "source": "Vansh"
+    },
+    {
+      "company": "Paccar",
+      "title": "Vehicle Software and Diagnostics Engineer Intern",
+      "location": "Mount Vernon, WA",
+      "url": "https://go.vansh.nyc/1Z3",
+      "posted_at": "2026-12-10",
+      "source": "Vansh"
+    },
+    {
+      "company": "Hyundai Motor Company",
+      "title": "ADAS Perception & ML Engineering Intern",
+      "location": "Superior Charter Township, MI",
+      "url": "https://go.vansh.nyc/1Z4",
       "posted_at": "2026-12-10",
       "source": "Vansh"
     },
@@ -14111,6 +14263,14 @@
       "title": "MF Data Analytics and Digital Transformation Intern",
       "location": "Windsor, CO",
       "url": "https://go.vansh.nyc/1Su",
+      "posted_at": "2026-12-03",
+      "source": "Vansh"
+    },
+    {
+      "company": "TE Connectivity",
+      "title": "Product Management Intern",
+      "location": "Middletown, PA",
+      "url": "https://go.vansh.nyc/1Zf",
       "posted_at": "2026-12-03",
       "source": "Vansh"
     },
@@ -22611,14 +22771,6 @@
       "source": "Vansh"
     },
     {
-      "company": "Activision Blizzard",
-      "title": "Game Systems Engineering Intern",
-      "location": "United States",
-      "url": "https://go.vansh.nyc/1zl?utm_source=github-vansh-ouckah",
-      "posted_at": "2026-11-18",
-      "source": "DereC4"
-    },
-    {
       "company": "NetApp",
       "title": "Software Engineer Intern, Cloud",
       "location": "San Jose, CA",
@@ -22655,14 +22807,6 @@
       "title": "Software Engineering Intern, Defense & Intel (D&I)",
       "location": "Chantilly, VA, Ann Arbor, MI, Lexington, MA, Kihei, HI, Beavercreek, OH, Lexington Park, MD, King of Prussia, PA, Colorado Springs, CO, Huntsville, AL, El Segundo, CA, Orlando, FL",
       "url": "https://go.vansh.nyc/1zz?utm_source=github-vansh-ouckah",
-      "posted_at": "2026-11-18",
-      "source": "DereC4"
-    },
-    {
-      "company": "Ericsson",
-      "title": "AI Software Engineer Intern \ud83d\udec2",
-      "location": "Plano, TX",
-      "url": "https://go.vansh.nyc/1zB?utm_source=github-vansh-ouckah",
       "posted_at": "2026-11-18",
       "source": "DereC4"
     },
@@ -23203,114 +23347,10 @@
       "source": "Vansh"
     },
     {
-      "company": "Samsung Semiconductor",
-      "title": "SSD Firmware Development Intern",
-      "location": "San Jose, CA",
-      "url": "https://go.vansh.nyc/1z0?utm_source=github-vansh-ouckah",
-      "posted_at": "2026-11-17",
-      "source": "DereC4"
-    },
-    {
-      "company": "Reliable Robotics Corporation",
-      "title": "Flight Software Engineer Intern",
-      "location": "Mountain View, CA",
-      "url": "https://go.vansh.nyc/1z1?utm_source=github-vansh-ouckah",
-      "posted_at": "2026-11-17",
-      "source": "DereC4"
-    },
-    {
-      "company": "NexusOne",
-      "title": "Data Engineering Intern",
-      "location": "Atlanta, GA",
-      "url": "https://go.vansh.nyc/1z2?utm_source=github-vansh-ouckah",
-      "posted_at": "2026-11-17",
-      "source": "DereC4"
-    },
-    {
-      "company": "Micron Technology",
-      "title": "AI Engineer Platform Intern",
-      "location": "Boise, ID",
-      "url": "https://go.vansh.nyc/1z5?utm_source=github-vansh-ouckah",
-      "posted_at": "2026-11-17",
-      "source": "DereC4"
-    },
-    {
-      "company": "Envita Solutions",
-      "title": "Software Engineering Intern, Applied AI",
-      "location": "Indianapolis, IN",
-      "url": "https://go.vansh.nyc/1z7?utm_source=github-vansh-ouckah",
-      "posted_at": "2026-11-17",
-      "source": "DereC4"
-    },
-    {
-      "company": "Envita Solutions",
-      "title": "Data Scientist Intern, Applied AI",
-      "location": "Indianapolis, IN",
-      "url": "https://go.vansh.nyc/1z8?utm_source=github-vansh-ouckah",
-      "posted_at": "2026-11-17",
-      "source": "DereC4"
-    },
-    {
-      "company": "Reliable Robotics Corporation",
-      "title": "FPGA Engineering Intern",
-      "location": "Mountain View, CA",
-      "url": "https://go.vansh.nyc/1za?utm_source=github-vansh-ouckah",
-      "posted_at": "2026-11-17",
-      "source": "DereC4"
-    },
-    {
-      "company": "IDEMIA North America",
-      "title": "Software Engineering Intern, Enrollment and Credentialing Services",
-      "location": "Brentwood, TN",
-      "url": "https://go.vansh.nyc/1zd?utm_source=github-vansh-ouckah",
-      "posted_at": "2026-11-17",
-      "source": "DereC4"
-    },
-    {
       "company": "Martin Marietta",
       "title": "Data Scientist Intern",
       "location": "Raleigh, NC",
       "url": "https://go.vansh.nyc/1ze?utm_source=github-vansh-ouckah",
-      "posted_at": "2026-11-17",
-      "source": "DereC4"
-    },
-    {
-      "company": "Martin Marietta",
-      "title": "Software Data Integration Engineer Intern",
-      "location": "Raleigh, NC",
-      "url": "https://go.vansh.nyc/1zf?utm_source=github-vansh-ouckah",
-      "posted_at": "2026-11-17",
-      "source": "DereC4"
-    },
-    {
-      "company": "Addepar",
-      "title": "Product Analyst Intern, Navigator",
-      "location": "New York, NY",
-      "url": "https://go.vansh.nyc/1zh?utm_source=github-vansh-ouckah",
-      "posted_at": "2026-11-17",
-      "source": "DereC4"
-    },
-    {
-      "company": "Horizon3.ai",
-      "title": "Research Intern, Adversarial Intelligence",
-      "location": "Chicago, IL, West Lafayette, IN",
-      "url": "https://go.vansh.nyc/1zk?utm_source=github-vansh-ouckah",
-      "posted_at": "2026-11-17",
-      "source": "DereC4"
-    },
-    {
-      "company": "State of Maryland",
-      "title": "Quantitative Analyst Intern",
-      "location": "Baltimore, MD",
-      "url": "https://go.vansh.nyc/1zI?utm_source=github-vansh-ouckah",
-      "posted_at": "2026-11-17",
-      "source": "DereC4"
-    },
-    {
-      "company": "SSI ShipConstructor",
-      "title": "Software Developer Co-op",
-      "location": "Victoria, Canada",
-      "url": "https://go.vansh.nyc/1zJ?utm_source=github-vansh-ouckah",
       "posted_at": "2026-11-17",
       "source": "DereC4"
     },
@@ -28915,14 +28955,6 @@
       "source": "DereC4"
     },
     {
-      "company": "Samsung Semiconductor",
-      "title": "Intern - Systems Software Engineering",
-      "location": "San Jose, CA",
-      "url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8046887003",
-      "posted_at": "2026-11-03",
-      "source": "DereC4"
-    },
-    {
       "company": "Two Six Technologies",
       "title": "Systems Software Engineering Intern",
       "location": "Arlington, VA",
@@ -29291,6 +29323,14 @@
       "source": "DereC4"
     },
     {
+      "company": "Samsung Semiconductor",
+      "title": "Intern - Systems Software Engineering",
+      "location": "San Jose, CA",
+      "url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8046887003",
+      "posted_at": "2026-11-03",
+      "source": "DereC4"
+    },
+    {
       "company": "Sophinea",
       "title": "Mobile App Developer Intern",
       "location": "Manassas, VA",
@@ -29409,14 +29449,6 @@
       "url": "https://www.dreamworkhq.com/job/27482dad-ef2a-45af-a4cb-13e2bd93c5b2?utm_source=github&utm_campaign=gh-tech-internships",
       "posted_at": "2026-11-02",
       "source": "Dreamwork"
-    },
-    {
-      "company": "Subtotal",
-      "title": "Software Engineering Intern",
-      "location": "USA",
-      "url": "https://jobs.ashbyhq.com/subtotal/3891929c-0ee6-46ea-a833-4efba2862801",
-      "posted_at": "2026-11-02",
-      "source": "DereC4"
     },
     {
       "company": "Samsung",
@@ -29935,6 +29967,14 @@
       "title": "Research Intern - Machine Learning and Optimization - Redmond",
       "location": "Redmond, WA",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557049981",
+      "posted_at": "2026-11-02",
+      "source": "DereC4"
+    },
+    {
+      "company": "Subtotal",
+      "title": "Software Engineering Intern",
+      "location": "USA",
+      "url": "https://jobs.ashbyhq.com/subtotal/3891929c-0ee6-46ea-a833-4efba2862801",
       "posted_at": "2026-11-02",
       "source": "DereC4"
     },
@@ -32579,22 +32619,6 @@
       "source": "Dreamwork"
     },
     {
-      "company": "Garda Capital Partners",
-      "title": "Software Engineer Intern (C#)",
-      "location": "Wayzata, Minnesota, United States",
-      "url": "https://job-boards.greenhouse.io/gardacp/jobs/6238021004",
-      "posted_at": "2026-10-28",
-      "source": "Zshah"
-    },
-    {
-      "company": "USAFacts",
-      "title": "AI & Software Engineering Intern",
-      "location": "Bellevue, WA",
-      "url": "https://job-boards.greenhouse.io/usafacts/jobs/4472154009",
-      "posted_at": "2026-10-28",
-      "source": "Zshah"
-    },
-    {
       "company": "Clean Harbors",
       "title": "Software & Field Technology Intern IS | Summer 2027",
       "location": "Deer Park, TX, United States",
@@ -32603,42 +32627,10 @@
       "source": "Zshah"
     },
     {
-      "company": "Intuitive Surgical",
-      "title": "AI Research Intern",
-      "location": "Sunnyvale, CA, United States",
-      "url": "https://jobs.smartrecruiters.com/Intuitive/744000158312151",
-      "posted_at": "2026-10-28",
-      "source": "Zshah"
-    },
-    {
-      "company": "Intuitive Surgical",
-      "title": "Manufacturing Software Engineering Intern",
-      "location": "Sunnyvale, CA, United States",
-      "url": "https://jobs.smartrecruiters.com/Intuitive/744000158313919",
-      "posted_at": "2026-10-28",
-      "source": "Zshah"
-    },
-    {
       "company": "ABB",
       "title": "AI Robotics Intern- Fall 2026",
       "location": "Milpitas, California, USA",
       "url": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/Milpitas-California-USA/AI-Robotics-Intern--Fall-2026_JR00044846",
-      "posted_at": "2026-10-28",
-      "source": "Zshah"
-    },
-    {
-      "company": "Allegion",
-      "title": "Summer Intern \u2013 Software Engineering \u2013 Quality Assurance",
-      "location": "Golden, CO",
-      "url": "https://allegion.wd5.myworkdayjobs.com/careers/job/Golden-CO/Summer-Intern---Software-Engineering---Quality-Assurance_JR37472-1",
-      "posted_at": "2026-10-28",
-      "source": "Zshah"
-    },
-    {
-      "company": "Allegion",
-      "title": "Summer Intern - Software Systems Engineering",
-      "location": "Golden, CO",
-      "url": "https://allegion.wd5.myworkdayjobs.com/careers/job/Golden-CO/Summer-Intern---Software-Systems-Engineering_JR37395-1",
       "posted_at": "2026-10-28",
       "source": "Zshah"
     },
@@ -32663,62 +32655,6 @@
       "title": "Summer 2027 Data Scientist Intern - Master's (Santa Clara, CA)",
       "location": "Santa Clara,CA",
       "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Data-Scientist-Intern---Master-s--Santa-Clara--CA-_R2627691",
-      "posted_at": "2026-10-28",
-      "source": "Zshah"
-    },
-    {
-      "company": "ASML",
-      "title": "Internship- Software Development Engineer in Test",
-      "location": "San Diego, CA, USA",
-      "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship--Software-Development-Engineer-in-Test_J-00354459",
-      "posted_at": "2026-10-28",
-      "source": "Zshah"
-    },
-    {
-      "company": "ASML",
-      "title": "Internship/Co-Op: Data Engineer",
-      "location": "San Diego, CA, USA",
-      "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-Co-Op--Data-Engineer_J-00355626",
-      "posted_at": "2026-10-28",
-      "source": "Zshah"
-    },
-    {
-      "company": "Leidos",
-      "title": "Energy & Infrastructure Consulting Summer Intern",
-      "location": "Denver, CO",
-      "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Denver-CO/Energy---Infrastructure-Consulting-Summer-Intern_R-00195653-1",
-      "posted_at": "2026-10-28",
-      "source": "Zshah"
-    },
-    {
-      "company": "Leidos",
-      "title": "Data Engineer Intern",
-      "location": "Fort Belvoir, VA",
-      "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Fort-Belvoir-VA/Data-Engineer-Intern_R-00195576",
-      "posted_at": "2026-10-28",
-      "source": "Zshah"
-    },
-    {
-      "company": "Leidos",
-      "title": "Energy & Infrastructure Consulting Summer Intern",
-      "location": "Framingham, MA",
-      "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Framingham-MA/Energy---Infrastructure-Consulting-Summer-Intern_R-00195678",
-      "posted_at": "2026-10-28",
-      "source": "Zshah"
-    },
-    {
-      "company": "Micron Technology",
-      "title": "Intern - Embedded Software Engineer",
-      "location": "Boise, ID - SIG Building",
-      "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---SIG-Building/Embedded-Software-Engineering-Intern_JR115959",
-      "posted_at": "2026-10-28",
-      "source": "Zshah"
-    },
-    {
-      "company": "National Laboratory of the Rockies",
-      "title": "Graduate Intern \u2013 Agentic AI-Driven Computational Synthesis of PGM-free Fuel Cell Catalysts",
-      "location": "Golden, CO",
-      "url": "https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Intern----Agentic-AI-Driven-Computational-Synthesis-of-PGM-free-Fuel-Cell-Catalysts_R14571",
       "posted_at": "2026-10-28",
       "source": "Zshah"
     },
@@ -50619,14 +50555,6 @@
       "source": "Dreamwork"
     },
     {
-      "company": "The Voleon Group",
-      "title": "Software Engineer Intern - (Summer 2027)",
-      "location": "Berkeley, CA",
-      "url": "https://jobs.ashbyhq.com/voleon/57f1b666-2f4b-4bad-aac0-fa42a1c8fdf6",
-      "posted_at": "2026-08-14",
-      "source": "Zshah"
-    },
-    {
       "company": "The Nuclear Company",
       "title": "Summer 2027 AI Applied Research Intern",
       "location": "Washington, DC",
@@ -53012,6 +52940,30 @@
     },
     {
       "company": "NVIDIA",
+      "title": "Software Verification Engineer",
+      "location": "Israel, Yokneam",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/job/Israel-Yokneam/Software-Verification-Engineer_JR2017219",
+      "posted_at": null,
+      "source": "NVIDIA Careers"
+    },
+    {
+      "company": "NVIDIA",
+      "title": "Senior SRE Engineer",
+      "location": "2 Locations",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/job/Israel-Tel-Aviv/Senior-SRE-Engineer_JR2029097",
+      "posted_at": null,
+      "source": "NVIDIA Careers"
+    },
+    {
+      "company": "NVIDIA",
+      "title": "Senior Software Technical Program Manager",
+      "location": "3 Locations",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/job/Israel-Yokneam/Senior-Software-Technical-Program-Manager_JR2026898",
+      "posted_at": null,
+      "source": "NVIDIA Careers"
+    },
+    {
+      "company": "NVIDIA",
       "title": "Senior AI Infrastructure Engineer - EDA Infrastructure",
       "location": "5 Locations",
       "url": "https://nvidia.wd5.myworkdayjobs.com/job/US-CA-Remote/Senior-AI-infrastructure-engineer---Hardware-Infrastructure-Engineering_JR2024816",
@@ -53143,30 +53095,6 @@
       "title": "Electrical Design Engineer, AI Factory Deployment",
       "location": "6 Locations",
       "url": "https://nvidia.wd5.myworkdayjobs.com/job/US-CA-Santa-Clara/Electrical-Design-Engineer--AI-Factory-Deployment_JR2031357",
-      "posted_at": null,
-      "source": "NVIDIA Careers"
-    },
-    {
-      "company": "NVIDIA",
-      "title": "Senior Cloud Software Engineer, Developer Tools",
-      "location": "US, CA, Santa Clara",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/job/US-CA-Santa-Clara/Senior-Cloud-Software-Engineer--Developer-Tools_JR2031218",
-      "posted_at": null,
-      "source": "NVIDIA Careers"
-    },
-    {
-      "company": "NVIDIA",
-      "title": "Principal Program Manager \u2013 Circuit Solutions Group",
-      "location": "US, CA, Santa Clara",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/job/US-CA-Santa-Clara/Principal-Program-Manager---Circuit-Solutions-Group_JR2031639-1",
-      "posted_at": null,
-      "source": "NVIDIA Careers"
-    },
-    {
-      "company": "NVIDIA",
-      "title": "Senior Production Engineer, Object Store - DGX Cloud",
-      "location": "2 Locations",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/job/US-CA-Santa-Clara/Senior-Storage-Production-Engineer---DGX-Cloud_JR2021335",
       "posted_at": null,
       "source": "NVIDIA Careers"
     },
