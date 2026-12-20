@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-20T20:00:07.142585+00:00",
+  "checked_at": "2026-12-20T23:27:06.061854+00:00",
   "sources": [
     {
       "name": "Amazon Jobs",
@@ -13,10 +13,9 @@
       "name": "NVIDIA Careers",
       "careers_url": "https://www.nvidia.com/en-us/about-nvidia/careers/",
       "endpoint": "https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs",
-      "policy_check": "fetch failed",
+      "policy_check": "robots.txt allows this public URL",
       "allowed": true,
-      "jobs": 0,
-      "error": "Unable to fetch https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs: HTTP Error 429: Too Many Requests"
+      "jobs": 20
     },
     {
       "name": "Google Careers",
@@ -171,7 +170,7 @@
       "endpoint": "https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/main/.github/scripts/listings.json",
       "policy_check": "robots.txt allows this public URL",
       "allowed": true,
-      "jobs": 2954
+      "jobs": 2957
     },
     {
       "name": "DereC4",
@@ -179,7 +178,7 @@
       "endpoint": "https://raw.githubusercontent.com/DereC4/internships-and-newgrad/main/README.md",
       "policy_check": "robots.txt allows this public URL",
       "allowed": true,
-      "jobs": 2457
+      "jobs": 2467
     }
   ]
 }
