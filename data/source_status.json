@@ -1,13 +1,14 @@
 {
-  "checked_at": "2026-12-21T10:24:48.697905+00:00",
+  "checked_at": "2026-12-21T19:56:30.112411+00:00",
   "sources": [
     {
       "name": "Amazon Jobs",
       "careers_url": "https://www.amazon.jobs/",
       "endpoint": "https://www.amazon.jobs/en/search.json?base_query=intern&loc_query=United%20States&sort=recent",
-      "policy_check": "robots.txt allows this public URL",
+      "policy_check": "fetch failed",
       "allowed": true,
-      "jobs": 10
+      "jobs": 0,
+      "error": "'utf-8' codec can't decode byte 0x8b in position 1: invalid start byte"
     },
     {
       "name": "NVIDIA Careers",
@@ -132,7 +133,7 @@
       "endpoint": "https://boards-api.greenhouse.io/v1/boards/coinbase/jobs?content=true",
       "policy_check": "robots.txt allows this public URL",
       "allowed": true,
-      "jobs": 15
+      "jobs": 14
     },
     {
       "name": "Dropbox Careers",
@@ -164,7 +165,7 @@
       "endpoint": "https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/main/data/jobs.json",
       "policy_check": "robots.txt allows this public URL",
       "allowed": true,
-      "jobs": 1144
+      "jobs": 1145
     },
     {
       "name": "Vansh",
@@ -172,7 +173,7 @@
       "endpoint": "https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/main/.github/scripts/listings.json",
       "policy_check": "robots.txt allows this public URL",
       "allowed": true,
-      "jobs": 2962
+      "jobs": 2945
     },
     {
       "name": "DereC4",
@@ -180,7 +181,7 @@
       "endpoint": "https://raw.githubusercontent.com/DereC4/internships-and-newgrad/main/README.md",
       "policy_check": "robots.txt allows this public URL",
       "allowed": true,
-      "jobs": 2407
+      "jobs": 2387
     }
   ]
 }
