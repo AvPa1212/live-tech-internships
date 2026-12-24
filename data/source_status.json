@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-24T08:45:18.199313+00:00",
+  "checked_at": "2026-12-24T16:25:05.486203+00:00",
   "sources": [
     {
       "name": "Amazon Jobs",
@@ -92,70 +92,63 @@
       "policy_check": "fetch failed",
       "allowed": true,
       "jobs": 0,
-      "error": "Unable to fetch https://boards-api.greenhouse.io/v1/boards/openai/jobs?content=true: HTTP Error 429: Too Many Requests"
+      "error": "Unable to fetch https://boards-api.greenhouse.io/v1/boards/openai/jobs?content=true: HTTP Error 404: Not Found"
     },
     {
       "name": "Stripe Careers",
       "careers_url": "https://stripe.com/jobs/",
       "endpoint": "https://boards-api.greenhouse.io/v1/boards/stripe/jobs?content=true",
-      "policy_check": "fetch failed",
+      "policy_check": "robots.txt allows this public URL",
       "allowed": true,
-      "jobs": 0,
-      "error": "Unable to fetch https://boards-api.greenhouse.io/v1/boards/stripe/jobs?content=true: HTTP Error 429: Too Many Requests"
+      "jobs": 25
     },
     {
       "name": "Cloudflare Careers",
       "careers_url": "https://www.cloudflare.com/careers/",
       "endpoint": "https://boards-api.greenhouse.io/v1/boards/cloudflare/jobs?content=true",
-      "policy_check": "fetch failed",
+      "policy_check": "robots.txt allows this public URL",
       "allowed": true,
-      "jobs": 0,
-      "error": "Unable to fetch https://boards-api.greenhouse.io/v1/boards/cloudflare/jobs?content=true: HTTP Error 429: Too Many Requests"
+      "jobs": 10
     },
     {
       "name": "Datadog Careers",
       "careers_url": "https://careers.datadoghq.com/",
       "endpoint": "https://boards-api.greenhouse.io/v1/boards/datadog/jobs?content=true",
-      "policy_check": "fetch failed",
+      "policy_check": "robots.txt allows this public URL",
       "allowed": true,
-      "jobs": 0,
-      "error": "Unable to fetch https://boards-api.greenhouse.io/v1/boards/datadog/jobs?content=true: HTTP Error 429: Too Many Requests"
+      "jobs": 4
     },
     {
       "name": "Figma Careers",
       "careers_url": "https://www.figma.com/careers/",
       "endpoint": "https://boards-api.greenhouse.io/v1/boards/figma/jobs?content=true",
-      "policy_check": "fetch failed",
+      "policy_check": "robots.txt allows this public URL",
       "allowed": true,
-      "jobs": 0,
-      "error": "Unable to fetch https://boards-api.greenhouse.io/v1/boards/figma/jobs?content=true: HTTP Error 429: Too Many Requests"
+      "jobs": 7
     },
     {
       "name": "Coinbase Careers",
       "careers_url": "https://www.coinbase.com/careers",
       "endpoint": "https://boards-api.greenhouse.io/v1/boards/coinbase/jobs?content=true",
-      "policy_check": "fetch failed",
+      "policy_check": "robots.txt allows this public URL",
       "allowed": true,
-      "jobs": 0,
-      "error": "Unable to fetch https://boards-api.greenhouse.io/v1/boards/coinbase/jobs?content=true: HTTP Error 429: Too Many Requests"
+      "jobs": 11
     },
     {
       "name": "Dropbox Careers",
       "careers_url": "https://jobs.dropbox.com/",
       "endpoint": "https://boards-api.greenhouse.io/v1/boards/dropbox/jobs?content=true",
-      "policy_check": "fetch failed",
+      "policy_check": "robots.txt allows this public URL",
       "allowed": true,
-      "jobs": 0,
-      "error": "Unable to fetch https://boards-api.greenhouse.io/v1/boards/dropbox/jobs?content=true: HTTP Error 429: Too Many Requests"
+      "jobs": 1
     },
     {
       "name": "Reddit Careers",
       "careers_url": "https://www.redditinc.com/careers",
       "endpoint": "https://boards-api.greenhouse.io/v1/boards/reddit/jobs?content=true",
-      "policy_check": "fetch failed",
+      "policy_check": "robots.txt allows this public URL",
       "allowed": true,
-      "jobs": 0,
-      "error": "Unable to fetch https://boards-api.greenhouse.io/v1/boards/reddit/jobs?content=true: HTTP Error 429: Too Many Requests"
+      "jobs": 1
     },
     {
       "name": "Dreamwork",
@@ -179,7 +172,7 @@
       "endpoint": "https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/main/.github/scripts/listings.json",
       "policy_check": "robots.txt allows this public URL",
       "allowed": true,
-      "jobs": 2990
+      "jobs": 2992
     },
     {
       "name": "DereC4",
@@ -187,7 +180,7 @@
       "endpoint": "https://raw.githubusercontent.com/DereC4/internships-and-newgrad/main/README.md",
       "policy_check": "robots.txt allows this public URL",
       "allowed": true,
-      "jobs": 2482
+      "jobs": 2470
     }
   ]
 }
