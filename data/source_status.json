@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-28T09:41:53.513965+00:00",
+  "checked_at": "2026-12-28T20:46:27.785712+00:00",
   "sources": [
     {
       "name": "Amazon Jobs",
@@ -71,10 +71,9 @@
       "name": "Intel Jobs",
       "careers_url": "https://jobs.intel.com/",
       "endpoint": "https://jobs.intel.com/en/search-jobs/intern/599/1",
-      "policy_check": "fetch failed",
+      "policy_check": "robots.txt allows this public URL",
       "allowed": true,
-      "jobs": 0,
-      "error": "Unable to fetch https://jobs.intel.com/en/search-jobs/intern/599/1: HTTP Error 429: Too Many Requests"
+      "jobs": 0
     },
     {
       "name": "Salesforce Careers",
@@ -139,7 +138,7 @@
       "endpoint": "https://boards-api.greenhouse.io/v1/boards/dropbox/jobs?content=true",
       "policy_check": "robots.txt allows this public URL",
       "allowed": true,
-      "jobs": 1
+      "jobs": 2
     },
     {
       "name": "Reddit Careers",
@@ -171,7 +170,7 @@
       "endpoint": "https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/main/.github/scripts/listings.json",
       "policy_check": "robots.txt allows this public URL",
       "allowed": true,
-      "jobs": 3123
+      "jobs": 3136
     },
     {
       "name": "DereC4",
@@ -179,7 +178,7 @@
       "endpoint": "https://raw.githubusercontent.com/DereC4/internships-and-newgrad/main/README.md",
       "policy_check": "robots.txt allows this public URL",
       "allowed": true,
-      "jobs": 2496
+      "jobs": 2491
     }
   ]
 }
