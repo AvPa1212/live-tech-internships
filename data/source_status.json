@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-02T06:07:52.603852+00:00",
+  "checked_at": "2027-01-02T14:01:09.387364+00:00",
   "sources": [
     {
       "name": "Amazon Jobs",
@@ -163,7 +163,7 @@
       "endpoint": "https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/main/data/jobs.json",
       "policy_check": "robots.txt allows this public URL",
       "allowed": true,
-      "jobs": 1077
+      "jobs": 1069
     },
     {
       "name": "Vansh",
@@ -171,7 +171,7 @@
       "endpoint": "https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/main/.github/scripts/listings.json",
       "policy_check": "robots.txt allows this public URL",
       "allowed": true,
-      "jobs": 3179
+      "jobs": 3177
     },
     {
       "name": "DereC4",
@@ -179,7 +179,7 @@
       "endpoint": "https://raw.githubusercontent.com/DereC4/internships-and-newgrad/main/README.md",
       "policy_check": "robots.txt allows this public URL",
       "allowed": true,
-      "jobs": 2557
+      "jobs": 2562
     }
   ]
 }
